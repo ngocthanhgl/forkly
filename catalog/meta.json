@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "scanned_at": "2026-11-29T14:06:03.782898+00:00",
+ "scanned_at": "2026-11-29T14:41:12.527812+00:00",
  "tool": "tools/scan.py",
  "query_set": 12,
  "query_sets": [
@@ -21,19 +21,19 @@
   "android shopping archived:false fork:false"
  ],
  "candidates": 9003,
- "pending": 9003,
- "checked": 1710,
- "checked_total": 1710,
- "verified_today": 480,
- "carried_over": 11006,
+ "pending": 7293,
+ "checked": 1709,
+ "checked_total": 3419,
+ "verified_today": 390,
+ "carried_over": 11041,
  "dropped_stale": 0,
  "truncated": true,
  "resumed": true,
  "interrupted": false,
  "complete": false,
  "error": null,
- "duration_s": 2101.0,
- "matches": 11041,
- "index_matches": 11041,
- "index_bytes": 9233955
+ "duration_s": 2101.2,
+ "matches": 11125,
+ "index_matches": 11125,
+ "index_bytes": 9302254
 }
