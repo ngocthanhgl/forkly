@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "scanned_at": "2026-11-29T13:31:00.703949+00:00",
+ "scanned_at": "2026-11-29T14:06:03.782898+00:00",
  "tool": "tools/scan.py",
  "query_set": 12,
  "query_sets": [
@@ -22,18 +22,18 @@
  ],
  "candidates": 9003,
  "pending": 9003,
- "checked": 0,
- "checked_total": 0,
- "verified_today": 0,
+ "checked": 1710,
+ "checked_total": 1710,
+ "verified_today": 480,
  "carried_over": 11006,
  "dropped_stale": 0,
  "truncated": true,
- "resumed": false,
+ "resumed": true,
  "interrupted": false,
  "complete": false,
  "error": null,
- "duration_s": 12573.8,
- "matches": 11006,
- "index_matches": 11006,
- "index_bytes": 9203693
+ "duration_s": 2101.0,
+ "matches": 11041,
+ "index_matches": 11041,
+ "index_bytes": 9233955
 }
