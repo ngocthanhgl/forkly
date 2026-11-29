@@ -278834,7 +278834,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-26",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 203462018,
    "full_name": "Breta01/docus",
@@ -281389,6 +281389,56 @@
     "download_url": "https://github.com/subeichen1/casthub/releases/download/v0.3.3/checksums.txt",
     "digest": "sha256:7f696b30f8bf772b379dec88cfc0684eaf6b81cabfbc98d0b4fbb7ba18cbf05c",
     "download_count": 58
+   }
+  ]
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1438688357,
+   "full_name": "hardsilinder/FableDroid",
+   "owner": "hardsilinder",
+   "avatar_url": "https://avatars.githubusercontent.com/u/185373834?v=4",
+   "description": "Fable II running natively on Android: static recompilation to arm64 with a Vulkan renderer. Bring your own game.",
+   "stars": 50,
+   "forks": 5,
+   "topics": [
+    "android",
+    "fable-2",
+    "recompilation",
+    "vulkan",
+    "xbox-360"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-27T02:09:24Z",
+   "created_at": "2026-10-29T16:37:49Z",
+   "license": "MIT",
+   "language": "C++",
+   "openIssues": 10,
+   "watchers": null,
+   "homepage": null,
+   "pushedAt": "2026-11-25T20:35:30Z"
+  },
+  "release": {
+   "id": 458550626,
+   "tag": "v0.9.0",
+   "name": "FableDroid 0.9.0",
+   "notes": "FableDroid 0.9.0: about 99% of the game's code is now decompiled to native code (59,958 of 60,481 functions: game code 99.5%, library code 98.5%). The remaining ~520 functions still run through the recompiled path and are being rewritten by hand.\n\n### Status\n- Tested on the AYN Thor (Adreno 740): boots, loads a save and plays the full forest route with no crashes.\n- Performance on the Thor: the default is a locked 30 FPS (the Xbox 360's cap, steadiest). With the experimental 60 FPS setting (Settings > Frame rate) it runs about 57 FPS median, with lows around 37 FPS in heavy scenes; 40 and 60 FPS can stutter briefly while walking.\n- Adreno 8xx (Odin 3, Snapdragon 8 Elite/Gen 5) and Mali are still untested on this build. Reports and logs are very welcome.\n\n### Known issues\n- The item wheel in the on-screen display occasionally draws incorrectly.\n\n### Installing\nInstalls over 0.6.x as a normal update; your game files and saves are kept.\n\nNew installs: install the APK and follow the setup steps in the README. You still need your own copy of Fable II (Game of the Year edition); no game files are included.\n\nSHA-256: `fed486bae071f47457a5f9f6fb32fd6859d25cb2528bc3a69daa85e4a72770bd`\n",
+   "published_at": "2026-11-25T19:24:26Z",
+   "html_url": "https://github.com/hardsilinder/FableDroid/releases/tag/v0.9.0",
+   "prerelease": false
+  },
+  "assets": [
+   {
+    "id": 793035357,
+    "name": "FableDroid-0.9.0.apk",
+    "content_type": "application/vnd.android.package-archive",
+    "size": 82741239,
+    "download_url": "https://github.com/hardsilinder/FableDroid/releases/download/v0.9.0/FableDroid-0.9.0.apk",
+    "digest": "sha256:fed486bae071f47457a5f9f6fb32fd6859d25cb2528bc3a69daa85e4a72770bd",
+    "download_count": 663
    }
   ]
  },
@@ -285933,56 +285983,6 @@
     "download_url": "https://github.com/applidium/CandyCrushSolver/releases/download/v1.0.1/candycrush_solver.apk",
     "digest": null,
     "download_count": 778
-   }
-  ]
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-24",
-  "repo": {
-   "id": 1438688357,
-   "full_name": "hardsilinder/FableDroid",
-   "owner": "hardsilinder",
-   "avatar_url": "https://avatars.githubusercontent.com/u/185373834?v=4",
-   "description": "Fable II running natively on Android: static recompilation to arm64 with a Vulkan renderer. Bring your own game.",
-   "stars": 46,
-   "forks": 5,
-   "topics": [
-    "android",
-    "fable-2",
-    "recompilation",
-    "vulkan",
-    "xbox-360"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-23T13:49:03Z",
-   "created_at": "2026-10-29T16:37:49Z",
-   "license": "MIT",
-   "language": "C++",
-   "openIssues": 8,
-   "watchers": null,
-   "homepage": null,
-   "pushedAt": "2026-11-02T17:00:23Z"
-  },
-  "release": {
-   "id": 431727270,
-   "tag": "v0.6.3-beta",
-   "name": "FableDroid 0.6.3 beta",
-   "notes": "> **Beta.** Playable at the 30 FPS cap on the AYN Thor, with known graphics bugs and only a few devices tested so far.\n\n**Update to 0.6.2.** Installs over 0.6.2 and keeps your saves (same signing key).\n\n**Bring your own game:** you need an ISO of a supported Fable II disc. This APK contains no game data (no art, audio, maps or video).\n\n## What's fixed\n- **On-screen touch controls didn't work on some phones**, so the game stayed on \"Press A to start\" (#3, also reported on Reddit with a Snapdragon 8s Gen 4). Some phones (e.g. Xiaomi/Poco on HyperOS) have a built-in key device that reports a d-pad; it was mistaken for a game controller and received the touch presses. Now only real gamepads count as controllers, so touch input reaches the game.\n- **\"Unrecognised game executable\"** now shows a short ID of your game file. Please include it when reporting, so we can identify the version (#4).\n\n## Controllers\nBluetooth and USB gamepads and the built-in controls on handhelds (AYN Thor, Odin, Retroid) are supported. The touch overlay hides automatically when a controller is connected (configurable), and buttons can be remapped in the launcher.\n\n## Install\n1. Download **FableDroid-0.6.3-beta.apk** below and open it on your device.\n2. First install only: copy your Fable II ISO to the device, open the app, tap **Select game ISO**, choose the file and wait for it to install.\n3. Tap **Play**.\n\nRequires Android 12+, 64-bit, about 7 GB free (plus the ISO while installing). An Adreno 7xx GPU (Snapdragon 8 Gen 1 or newer) is strongly recommended. On other GPUs, check the **Recommended** section under **GPU drivers / downloads**.\n\n## Known issues\n- Hero/dog skin morphing (ageing, scars) is off by default; they use base skin.\n- Items may show black in the chest \"take item\" preview.\n- Corrupted lower screen when the camera is pressed against a wall.\n- Adreno 8xx: texture tiling and occasional \"exploding\" geometry reported with Turnip Gen8 (#1).\n- Occasional slow frames; short hitches the",
-   "published_at": "2026-11-02T17:01:29Z",
-   "html_url": "https://github.com/hardsilinder/FableDroid/releases/tag/v0.6.3-beta",
-   "prerelease": false
-  },
-  "assets": [
-   {
-    "id": 702496644,
-    "name": "FableDroid-0.6.3-beta.apk",
-    "content_type": "application/vnd.android.package-archive",
-    "size": 45861883,
-    "download_url": "https://github.com/hardsilinder/FableDroid/releases/download/v0.6.3-beta/FableDroid-0.6.3-beta.apk",
-    "digest": "sha256:2f1053899bd1b3e2601d62c751751b0ed8b8032e903260ee77f2f51d9aec910a",
-    "download_count": 2589
    }
   ]
  },
@@ -746592,6 +746592,371 @@
     "size": 8867159,
     "download_url": "https://github.com/commercialhelpdesk26-stack/my-money-manager/releases/download/V3/MyMoneyManager.apk",
     "digest": "sha256:6f1775610ebc7dac1696e82116bea598cb43ded66d0be4ff3a0cb00940af72b9",
+    "download_count": 1
+   }
+  ]
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1469470575,
+   "full_name": "JoseFEstevesP/financeVZ",
+   "owner": "JoseFEstevesP",
+   "avatar_url": "https://avatars.githubusercontent.com/u/59174114?v=4",
+   "description": "Finanzas personales en Android: Rust, Dioxus y SQLite.",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-24T00:36:11Z",
+   "created_at": "2026-11-24T00:35:40Z",
+   "license": "GPL-3.0",
+   "language": "Rust",
+   "openIssues": 0,
+   "watchers": null,
+   "homepage": null,
+   "pushedAt": "2026-11-28T22:22:31Z"
+  },
+  "release": {
+   "id": 461900178,
+   "tag": "v0.1.61",
+   "name": "v0.1.61",
+   "notes": "## v0.1.61\n\n### Corregido\n- Build F-Droid: corregido import faltante de `Uri` y stub de `UpdateCheckWorker` sin dependencia `androidx.work`.\n\n### Añadido\n- Metadata Fastlane completa para F-Droid: icono, feature graphic y capturas extra en es-ES/en-US.\n\nAPK firmado con keystore del proyecto (canal GitHub/self-update). La variante F-Droid se construye desde fuente con `FINANCEVZ_FDROID=1 bash scripts/build-release.sh`.\n",
+   "published_at": "2026-11-28T22:20:56Z",
+   "html_url": "https://github.com/JoseFEstevesP/financeVZ/releases/tag/v0.1.61",
+   "prerelease": false
+  },
+  "assets": [
+   {
+    "id": 806191708,
+    "name": "financevz.apk",
+    "content_type": "application/vnd.android.package-archive",
+    "size": 77550491,
+    "download_url": "https://github.com/JoseFEstevesP/financeVZ/releases/download/v0.1.61/financevz.apk",
+    "digest": "sha256:53182b5e99a2c681d145d56e58e1ef4c5f10b96af17c0349a820172c7e6024d4",
+    "download_count": 4
+   }
+  ]
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1448973992,
+   "full_name": "omakasekim/Ferrite",
+   "owner": "omakasekim",
+   "avatar_url": "https://avatars.githubusercontent.com/u/57784879?v=4",
+   "description": "Next trains, network maps, trip planning, walking directions and an airport board for all of Korea. Kotlin Multiplatform for Android, iOS and the web.",
+   "stars": 0,
+   "forks": 0,
+   "topics": [
+    "android",
+    "compose-multiplatform",
+    "korea",
+    "kotlin-multiplatform",
+    "transit"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-25T19:31:39Z",
+   "created_at": "2026-11-07T03:02:05Z",
+   "license": "MIT",
+   "language": "Kotlin",
+   "openIssues": 0,
+   "watchers": null,
+   "homepage": null,
+   "pushedAt": "2026-11-26T15:49:16Z"
+  },
+  "release": {
+   "id": 437305744,
+   "tag": "v0.2.0",
+   "name": "Ferrite v0.2.0",
+   "notes": "\n- Driving directions by vehicle: car, light car, electric car, truck with height and weight limits, motorbike and bicycle, with an option to avoid tolls.\n- An electric car's battery on arrival, with a stop at a charger added when the battery would run short. Both are estimates.\n- Car parks around the destination, one tap from being the place the route ends.\n- A taxi fare estimate for the same trip, at Seoul rates with the late night surcharge.\n- Trip planning by day: put places in any order and get the best order, arrival times, stays, costs and notes, saved on the device.\n- Nearest police stations, hospitals and fire stations as walking destinations, on the well-lit route.\n- Works abroad. Places can be searched worldwide, walking and driving work anywhere, public transport covers cities that publish timetables, and a street map opens on any place.\n\n",
+   "published_at": "2026-11-07T03:41:24Z",
+   "html_url": "https://github.com/omakasekim/Ferrite/releases/tag/v0.2.0",
+   "prerelease": false
+  },
+  "assets": [
+   {
+    "id": 719499768,
+    "name": "Ferrite-v0.2.0.apk",
+    "content_type": "application/vnd.android.package-archive",
+    "size": 2634645,
+    "download_url": "https://github.com/omakasekim/Ferrite/releases/download/v0.2.0/Ferrite-v0.2.0.apk",
+    "digest": "sha256:e21b5fd3505425424538d9222b2c1a8efd9dc17147329e5d239af6c38df12663",
+    "download_count": 6
+   },
+   {
+    "id": 719499770,
+    "name": "Ferrite-v0.2.0.apk.sha256",
+    "content_type": "application/octet-stream",
+    "size": 85,
+    "download_url": "https://github.com/omakasekim/Ferrite/releases/download/v0.2.0/Ferrite-v0.2.0.apk.sha256",
+    "digest": "sha256:ca6a36c057ab21865fdf60a1345f0a09d19bc7d879fd0da6bdc72a01831cd659",
+    "download_count": 2
+   },
+   {
+    "id": 719499137,
+    "name": "Ferrite-web-v0.2.0.tar.gz",
+    "content_type": "application/x-gtar",
+    "size": 5951806,
+    "download_url": "https://github.com/omakasekim/Ferrite/releases/download/v0.2.0/Ferrite-web-v0.2.0.tar.gz",
+    "digest": "sha256:3eeac3bd9299599afa8671aec4d783bd7cbdfa218637d3b74ea9532128f7ef75",
+    "download_count": 2
+   },
+   {
+    "id": 719499138,
+    "name": "SHA256SUMS",
+    "content_type": "application/octet-stream",
+    "size": 92,
+    "download_url": "https://github.com/omakasekim/Ferrite/releases/download/v0.2.0/SHA256SUMS",
+    "digest": "sha256:c39b8a08fd5ba9307a042c9dd68c6ccfa88a4943bdf0c2ae3a94626e5ee8c611",
+    "download_count": 2
+   }
+  ]
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1463103424,
+   "full_name": "zuLiebe/Linienbegleiter",
+   "owner": "zuLiebe",
+   "avatar_url": "https://avatars.githubusercontent.com/u/139193908?v=4",
+   "description": "Local Android Public Transit Route Companion, GPS Recorder & Geometry Editor (Kotlin, Compose, Room, MapLibre)",
+   "stars": 0,
+   "forks": 0,
+   "topics": [
+    "android",
+    "geojson",
+    "gps-logger",
+    "gpx",
+    "gtfs",
+    "jetpack-compose",
+    "kotlin",
+    "maplibre",
+    "open-source",
+    "public-transport"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-18T17:13:20Z",
+   "created_at": "2026-11-18T17:12:49Z",
+   "license": null,
+   "language": "Kotlin",
+   "openIssues": 0,
+   "watchers": null,
+   "homepage": null,
+   "pushedAt": "2026-11-24T07:38:24Z"
+  },
+  "release": {
+   "id": 451658924,
+   "tag": "v0.28",
+   "name": "Linienbegleiter v0.28 - Detailed Route Zones & Auto Zoom",
+   "notes": "# Linienbegleiter v0.28 Release\n\n### 🌟 What's New in v0.28:\n* **Detailed Route Zones (Детализированные зоны):** Added manual zone creation in `RouteEditorScreen` (terminals, station plazas) with customizable radius (30–300m) and target zoom level (17.0–19.5x).\n* **Room Database v6:** Added `editable_route_zones` and `editable_route_zone_annotations` tables with explicit migration `MIGRATION_5_6`.\n* **Automatic Zoom & Hysteresis:** During route navigation (`RouteFollowingScreen`), the app automatically zooms in to the zone detail level upon approach, with a +25m exit hysteresis buffer to prevent zoom flickering at boundaries, and smoothly returns to standard zoom upon exit.\n* **Route Simulation Playback (▶ Симуляция):** Virtual driver simulation mode in navigation to test routes and verify arrow orientations step-by-step.\n* **App Architecture:** Completely removed Home dashboard screen; app now launches directly into the interactive Map screen.\n\n---\n\n### 📦 Installation\nDownload `app-debug.apk` below and install it on any Android device running Android 8.0 (API 26) or higher.",
+   "published_at": "2026-11-19T17:07:12Z",
+   "html_url": "https://github.com/zuLiebe/Linienbegleiter/releases/tag/v0.28",
+   "prerelease": false
+  },
+  "assets": [
+   {
+    "id": 768576518,
+    "name": "app-debug.apk",
+    "content_type": "application/vnd.android.package-archive",
+    "size": 63932972,
+    "download_url": "https://github.com/zuLiebe/Linienbegleiter/releases/download/v0.28/app-debug.apk",
+    "digest": "sha256:349f9c32ad03684e483523ab4ece1909b2566086ad18eff4ec9ee598dfc61354",
+    "download_count": 1
+   }
+  ]
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1464405113,
+   "full_name": "dor2500/tafnit",
+   "owner": "dor2500",
+   "avatar_url": "https://avatars.githubusercontent.com/u/50528935?v=4",
+   "description": "Tafnit (תפנית) — Fast, ad-free, open-source Material You Android public transit app for Israel",
+   "stars": 0,
+   "forks": 0,
+   "topics": [
+    "android",
+    "gtfs",
+    "israel",
+    "jetpack-compose",
+    "kotlin",
+    "material-you",
+    "material3",
+    "open-source",
+    "public-transit"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-19T16:39:22Z",
+   "created_at": "2026-11-19T16:38:46Z",
+   "license": "MIT",
+   "language": "Kotlin",
+   "openIssues": 0,
+   "watchers": null,
+   "homepage": null,
+   "pushedAt": "2026-11-19T17:54:27Z"
+  },
+  "release": {
+   "id": 451714606,
+   "tag": "v1.2.0",
+   "name": "Tafnit (תפנית) v1.2.0",
+   "notes": "What's New in v1.2.0:\n- Google Android Platform Geocoder integration (uses device Google location/maps services without needing an API key)\n- OpenStreetMap Nominatim + Photon fallback for full Hebrew & English Israeli street address search (both Origin and Destination)\n- One-tap Open in Google Maps (Transit Mode) button inside Itinerary Details",
+   "published_at": "2026-11-19T17:54:27Z",
+   "html_url": "https://github.com/dor2500/tafnit/releases/tag/v1.2.0",
+   "prerelease": false
+  },
+  "assets": [
+   {
+    "id": 768677673,
+    "name": "tafnit-v1.2.0.apk",
+    "content_type": "application/vnd.android.package-archive",
+    "size": 26162456,
+    "download_url": "https://github.com/dor2500/tafnit/releases/download/v1.2.0/tafnit-v1.2.0.apk",
+    "digest": "sha256:43603f10ced89faf9cc5d2ac9e9bcfba69c58a56e1548d5bd7d5693cac1a915e",
+    "download_count": 2
+   }
+  ]
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1254348474,
+   "full_name": "kumar291098/Finance-Tracker-Mobile-App",
+   "owner": "kumar291098",
+   "avatar_url": "https://avatars.githubusercontent.com/u/63694950?v=4",
+   "description": "Android ",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-06-02T15:19:16Z",
+   "created_at": "2026-05-30T13:03:31Z",
+   "license": null,
+   "language": "Kotlin",
+   "openIssues": 0,
+   "watchers": null,
+   "homepage": null,
+   "pushedAt": "2026-06-02T15:09:55Z"
+  },
+  "release": {
+   "id": 331978897,
+   "tag": "v1.3.0",
+   "name": "v1.3.0 - Biometric Authentication Lock",
+   "notes": "Official launch of RupeeFlow featuring secure native Biometric fingerprint and device lock screen credential authentication.",
+   "published_at": "2026-05-30T17:35:24Z",
+   "html_url": "https://github.com/kumar291098/Finance-Tracker-Mobile-App/releases/tag/v1.3.0",
+   "prerelease": false
+  },
+  "assets": [
+   {
+    "id": 433916671,
+    "name": "app-release.apk",
+    "content_type": "application/vnd.android.package-archive",
+    "size": 13707350,
+    "download_url": "https://github.com/kumar291098/Finance-Tracker-Mobile-App/releases/download/v1.3.0/app-release.apk",
+    "digest": "sha256:dea05b1d6411b55b077ccc59b622b5b29239e0a0b30ede9c3cfffcaab58ec413",
+    "download_count": 0
+   }
+  ]
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1162261591,
+   "full_name": "youngbinkim0/spoke-express",
+   "owner": "youngbinkim0",
+   "avatar_url": "https://avatars.githubusercontent.com/u/64558592?v=4",
+   "description": "NYC bike + transit commute optimizer. Weather-aware routing across subway, bike, and walking. Web, Android & iOS.",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-02-28T22:17:37Z",
+   "created_at": "2026-02-20T03:37:12Z",
+   "license": "GPL-3.0",
+   "language": "Kotlin",
+   "openIssues": 0,
+   "watchers": null,
+   "homepage": null,
+   "pushedAt": "2026-02-28T22:17:33Z"
+  },
+  "release": {
+   "id": 288558020,
+   "tag": "v0.1",
+   "name": "Spoke Express v0.1",
+   "notes": "## Spoke Express v0.1 — NYC Bike + Transit Commute Optimizer\n\nFirst public release. Weather-aware routing across subway, bike, and walking for NYC commuters.\n\n### Features\n- 🚇 Live MTA train arrivals (GTFS-Realtime)\n- 🚲 Citi Bike station availability\n- 🌦️ Weather-aware route ranking (demotes bike on rainy days)\n- 📊 Compare walk, bike, and transit options side-by-side\n- ⚡ Auto-refresh every 30 seconds\n\n### Downloads\n- **Android**: Download `app-debug.apk` below → sideload on your device\n- **Web**: Clone this repo and run `cd web && ./start.sh`\n- **iOS**: Clone and build in Xcode (requires Mac)\n\n### Setup\n1. Install the app\n2. Open Settings and configure your home/work addresses\n3. Select nearby subway stations\n4. (Optional) Add an OpenWeatherMap API key for weather-aware ranking\n5. (Optional) Deploy the Cloudflare Worker for Google Routes transit directions\n\nSee [README](https://github.com/youngbinkim0/spoke-express#readme) for full setup.",
+   "published_at": "2026-02-20T03:40:55Z",
+   "html_url": "https://github.com/youngbinkim0/spoke-express/releases/tag/v0.1",
+   "prerelease": false
+  },
+  "assets": [
+   {
+    "id": 358962991,
+    "name": "app-debug.apk",
+    "content_type": "application/vnd.android.package-archive",
+    "size": 7111451,
+    "download_url": "https://github.com/youngbinkim0/spoke-express/releases/download/v0.1/app-debug.apk",
+    "digest": "sha256:0442a3aa38dacf4df0e9d5618b1d896e77b28097f268753d527fde907e9ce370",
+    "download_count": 5
+   }
+  ]
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1459066527,
+   "full_name": "MaXelDev/nexus",
+   "owner": "MaXelDev",
+   "avatar_url": "https://avatars.githubusercontent.com/u/131442162?v=4",
+   "description": "Full-screen glass dashboard for Fedora GNOME (Tauri v2): clock, apps, weather, transit, Notion, mail, Claude usage — one shortcut away. Optional Android companion via a self-hosted Cloudflare relay.",
+   "stars": 0,
+   "forks": 0,
+   "topics": [
+    "android",
+    "cloudflare-workers"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-16T01:49:21Z",
+   "created_at": "2026-11-15T17:36:45Z",
+   "license": "MIT",
+   "language": "TypeScript",
+   "openIssues": 0,
+   "watchers": null,
+   "homepage": null,
+   "pushedAt": "2026-11-16T01:03:30Z"
+  },
+  "release": {
+   "id": 446496183,
+   "tag": "android-v0.2.0",
+   "name": "NEXUS Android 0.2.0",
+   "notes": "- **Bitwarden Authenticator** in the dock, between the camera and Google Wallet. Its package is configurable through `authenticator` in the `[android]` section.\n- **QR scanner fixed**: the release build crashed on the first camera frame, and the app now asks for the camera permission before scanning.\n- **Device name field fixed** for Samsung Keyboard, which used to eat the first letter.\n\nUpdate over 0.1.0: `adb install -r nexus-android-v0.2.0.apk`, or open the APK on the phone. Your pairing is kept. Setup and pairing: [README → Android app](https://github.com/MaXelDev/nexus#android-app-optional).\n\nSHA-256: `6dd39b5c0a5d46d5f2c841f713670ea6de316eda8e1d284263289c2cf0adc936`\nSigning certificate SHA-256: `b5ab3065e700cbf32257f72250000e9b883ae515fd2b86f6b0dafbd43f138315` (same as 0.1.0)\n",
+   "published_at": "2026-11-16T01:04:06Z",
+   "html_url": "https://github.com/MaXelDev/nexus/releases/tag/android-v0.2.0",
+   "prerelease": false
+  },
+  "assets": [
+   {
+    "id": 752933348,
+    "name": "nexus-android-v0.2.0.apk",
+    "content_type": "application/vnd.android.package-archive",
+    "size": 9156682,
+    "download_url": "https://github.com/MaXelDev/nexus/releases/download/android-v0.2.0/nexus-android-v0.2.0.apk",
+    "digest": "sha256:6dd39b5c0a5d46d5f2c841f713670ea6de316eda8e1d284263289c2cf0adc936",
     "download_count": 1
    }
   ]

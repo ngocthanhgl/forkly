@@ -130172,7 +130172,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-26",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 203462018,
    "full_name": "Breta01/docus",
@@ -131414,6 +131414,38 @@
    "published_at": "2026-11-26T16:00:51Z",
    "prerelease": false,
    "apk_count": 4
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1438688357,
+   "full_name": "hardsilinder/FableDroid",
+   "owner": "hardsilinder",
+   "avatar_url": "https://avatars.githubusercontent.com/u/185373834?v=4",
+   "description": "Fable II running natively on Android: static recompilation to arm64 with a Vulkan renderer. Bring your own game.",
+   "stars": 50,
+   "forks": 5,
+   "topics": [
+    "android",
+    "fable-2",
+    "recompilation",
+    "vulkan",
+    "xbox-360"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-27T02:09:24Z",
+   "created_at": "2026-10-29T16:37:49Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 458550626,
+   "tag": "v0.9.0",
+   "published_at": "2026-11-25T19:24:26Z",
+   "prerelease": false,
+   "apk_count": 1
   }
  },
  {
@@ -133706,38 +133738,6 @@
    "id": 4029907,
    "tag": "v1.0.1",
    "published_at": "2016-09-01T14:54:42Z",
-   "prerelease": false,
-   "apk_count": 1
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-24",
-  "repo": {
-   "id": 1438688357,
-   "full_name": "hardsilinder/FableDroid",
-   "owner": "hardsilinder",
-   "avatar_url": "https://avatars.githubusercontent.com/u/185373834?v=4",
-   "description": "Fable II running natively on Android: static recompilation to arm64 with a Vulkan renderer. Bring your own game.",
-   "stars": 46,
-   "forks": 5,
-   "topics": [
-    "android",
-    "fable-2",
-    "recompilation",
-    "vulkan",
-    "xbox-360"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-23T13:49:03Z",
-   "created_at": "2026-10-29T16:37:49Z",
-   "license": "MIT"
-  },
-  "release": {
-   "id": 431727270,
-   "tag": "v0.6.3-beta",
-   "published_at": "2026-11-02T17:01:29Z",
    "prerelease": false,
    "apk_count": 1
   }
@@ -367170,6 +367170,218 @@
    "id": 450430703,
    "tag": "V3",
    "published_at": "2026-11-18T19:05:47Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1469470575,
+   "full_name": "JoseFEstevesP/financeVZ",
+   "owner": "JoseFEstevesP",
+   "avatar_url": "https://avatars.githubusercontent.com/u/59174114?v=4",
+   "description": "Finanzas personales en Android: Rust, Dioxus y SQLite.",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-24T00:36:11Z",
+   "created_at": "2026-11-24T00:35:40Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 461900178,
+   "tag": "v0.1.61",
+   "published_at": "2026-11-28T22:20:56Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1448973992,
+   "full_name": "omakasekim/Ferrite",
+   "owner": "omakasekim",
+   "avatar_url": "https://avatars.githubusercontent.com/u/57784879?v=4",
+   "description": "Next trains, network maps, trip planning, walking directions and an airport board for all of Korea. Kotlin Multiplatform for Android, iOS and the web.",
+   "stars": 0,
+   "forks": 0,
+   "topics": [
+    "android",
+    "compose-multiplatform",
+    "korea",
+    "kotlin-multiplatform",
+    "transit"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-25T19:31:39Z",
+   "created_at": "2026-11-07T03:02:05Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 437305744,
+   "tag": "v0.2.0",
+   "published_at": "2026-11-07T03:41:24Z",
+   "prerelease": false,
+   "apk_count": 4
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1463103424,
+   "full_name": "zuLiebe/Linienbegleiter",
+   "owner": "zuLiebe",
+   "avatar_url": "https://avatars.githubusercontent.com/u/139193908?v=4",
+   "description": "Local Android Public Transit Route Companion, GPS Recorder & Geometry Editor (Kotlin, Compose, Room, MapLibre)",
+   "stars": 0,
+   "forks": 0,
+   "topics": [
+    "android",
+    "geojson",
+    "gps-logger",
+    "gpx",
+    "gtfs",
+    "jetpack-compose",
+    "kotlin",
+    "maplibre",
+    "open-source",
+    "public-transport"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-18T17:13:20Z",
+   "created_at": "2026-11-18T17:12:49Z",
+   "license": null
+  },
+  "release": {
+   "id": 451658924,
+   "tag": "v0.28",
+   "published_at": "2026-11-19T17:07:12Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1464405113,
+   "full_name": "dor2500/tafnit",
+   "owner": "dor2500",
+   "avatar_url": "https://avatars.githubusercontent.com/u/50528935?v=4",
+   "description": "Tafnit (תפנית) — Fast, ad-free, open-source Material You Android public transit app for Israel",
+   "stars": 0,
+   "forks": 0,
+   "topics": [
+    "android",
+    "gtfs",
+    "israel",
+    "jetpack-compose",
+    "kotlin",
+    "material-you",
+    "material3",
+    "open-source",
+    "public-transit"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-19T16:39:22Z",
+   "created_at": "2026-11-19T16:38:46Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 451714606,
+   "tag": "v1.2.0",
+   "published_at": "2026-11-19T17:54:27Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1254348474,
+   "full_name": "kumar291098/Finance-Tracker-Mobile-App",
+   "owner": "kumar291098",
+   "avatar_url": "https://avatars.githubusercontent.com/u/63694950?v=4",
+   "description": "Android ",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-06-02T15:19:16Z",
+   "created_at": "2026-05-30T13:03:31Z",
+   "license": null
+  },
+  "release": {
+   "id": 331978897,
+   "tag": "v1.3.0",
+   "published_at": "2026-05-30T17:35:24Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1162261591,
+   "full_name": "youngbinkim0/spoke-express",
+   "owner": "youngbinkim0",
+   "avatar_url": "https://avatars.githubusercontent.com/u/64558592?v=4",
+   "description": "NYC bike + transit commute optimizer. Weather-aware routing across subway, bike, and walking. Web, Android & iOS.",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-02-28T22:17:37Z",
+   "created_at": "2026-02-20T03:37:12Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 288558020,
+   "tag": "v0.1",
+   "published_at": "2026-02-20T03:40:55Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1459066527,
+   "full_name": "MaXelDev/nexus",
+   "owner": "MaXelDev",
+   "avatar_url": "https://avatars.githubusercontent.com/u/131442162?v=4",
+   "description": "Full-screen glass dashboard for Fedora GNOME (Tauri v2): clock, apps, weather, transit, Notion, mail, Claude usage — one shortcut away. Optional Android companion via a self-hosted Cloudflare relay.",
+   "stars": 0,
+   "forks": 0,
+   "topics": [
+    "android",
+    "cloudflare-workers"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-16T01:49:21Z",
+   "created_at": "2026-11-15T17:36:45Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 446496183,
+   "tag": "android-v0.2.0",
+   "published_at": "2026-11-16T01:04:06Z",
    "prerelease": false,
    "apk_count": 1
   }
