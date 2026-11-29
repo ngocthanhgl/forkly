@@ -94326,7 +94326,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 630713358,
    "full_name": "Innovative-CST/Android-Code-Editor",
@@ -94574,6 +94574,32 @@
    "published_at": "2026-08-16T10:50:56Z",
    "prerelease": false,
    "apk_count": 3
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1440955004,
+   "full_name": "Knikt/APL-Launcher",
+   "owner": "Knikt",
+   "avatar_url": "https://avatars.githubusercontent.com/u/64802253?v=4",
+   "description": "An Apple TV-style home screen for Samsung (Tizen), LG (webOS) and Android TV",
+   "stars": 101,
+   "forks": 13,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T20:06:08Z",
+   "created_at": "2026-10-31T14:48:31Z",
+   "license": "Other"
+  },
+  "release": {
+   "id": 458030787,
+   "tag": "v1.3.11",
+   "published_at": "2026-11-25T11:39:35Z",
+   "prerelease": false,
+   "apk_count": 15
   }
  },
  {
@@ -95973,28 +95999,41 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-27",
+  "last_verified": "2026-11-29",
   "repo": {
-   "id": 1440955004,
-   "full_name": "Knikt/APL-Launcher",
-   "owner": "Knikt",
-   "avatar_url": "https://avatars.githubusercontent.com/u/64802253?v=4",
-   "description": "An Apple TV-style home screen for Samsung (Tizen), LG (webOS) and Android TV",
+   "id": 1360430391,
+   "full_name": "feelime/feelime",
+   "owner": "feelime",
+   "avatar_url": "https://avatars.githubusercontent.com/u/324545388?v=4",
+   "description": "离线优先的 Android 输入法：全拼/双拼、离线语音、常用语与剪贴板，数据不出设备 | Offline-first Android IME (librime · sherpa-onnx)",
    "stars": 99,
-   "forks": 12,
-   "topics": [],
+   "forks": 10,
+   "topics": [
+    "android",
+    "chinese-input",
+    "ime",
+    "input-method",
+    "keyboard",
+    "kotlin",
+    "librime",
+    "offline-first",
+    "pinyin",
+    "sherpa-onnx",
+    "speech-recognition",
+    "webview"
+   ],
    "archived": false,
    "default_branch": "main",
-   "updated_at": "2026-11-27T05:21:36Z",
-   "created_at": "2026-10-31T14:48:31Z",
-   "license": "Other"
+   "updated_at": "2026-11-28T04:47:56Z",
+   "created_at": "2026-09-07T16:14:14Z",
+   "license": "GPL-3.0"
   },
   "release": {
-   "id": 458030787,
-   "tag": "v1.3.11",
-   "published_at": "2026-11-25T11:39:35Z",
+   "id": 453559749,
+   "tag": "v1.4.12",
+   "published_at": "2026-11-21T08:58:21Z",
    "prerelease": false,
-   "apk_count": 15
+   "apk_count": 2
   }
  },
  {
@@ -97045,41 +97084,35 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-27",
+  "last_verified": "2026-11-29",
   "repo": {
-   "id": 1360430391,
-   "full_name": "feelime/feelime",
-   "owner": "feelime",
-   "avatar_url": "https://avatars.githubusercontent.com/u/324545388?v=4",
-   "description": "离线优先的 Android 输入法：全拼/双拼、离线语音、常用语与剪贴板，数据不出设备 | Offline-first Android IME (librime · sherpa-onnx)",
+   "id": 1067795575,
+   "full_name": "Ark-Repoleved/BDroid_X",
+   "owner": "Ark-Repoleved",
+   "avatar_url": "https://avatars.githubusercontent.com/u/167792817?v=4",
+   "description": "PC-free Browndust II Mod manager for Android",
    "stars": 98,
-   "forks": 10,
+   "forks": 6,
    "topics": [
-    "android",
-    "chinese-input",
-    "ime",
-    "input-method",
-    "keyboard",
-    "kotlin",
-    "librime",
-    "offline-first",
-    "pinyin",
-    "sherpa-onnx",
-    "speech-recognition",
-    "webview"
+    "2",
+    "bd2",
+    "brown",
+    "brown-dust-2",
+    "browndust2",
+    "dust"
    ],
    "archived": false,
    "default_branch": "main",
-   "updated_at": "2026-11-26T10:27:07Z",
-   "created_at": "2026-09-07T16:14:14Z",
-   "license": "GPL-3.0"
+   "updated_at": "2026-11-28T11:20:01Z",
+   "created_at": "2025-10-01T12:01:06Z",
+   "license": "MIT"
   },
   "release": {
-   "id": 453559749,
-   "tag": "v1.4.12",
-   "published_at": "2026-11-21T08:58:21Z",
+   "id": 461320406,
+   "tag": "1.5.2",
+   "published_at": "2026-11-28T05:17:02Z",
    "prerelease": false,
-   "apk_count": 2
+   "apk_count": 1
   }
  },
  {
@@ -97116,7 +97149,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 301160094,
    "full_name": "Edsuns/AdblockAndroid",
@@ -97858,7 +97891,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 162946998,
    "full_name": "GToad/Android_Anti_Debug",
@@ -98235,39 +98268,6 @@
    "id": 438355195,
    "tag": "v1.4.2",
    "published_at": "2026-11-08T16:06:05Z",
-   "prerelease": false,
-   "apk_count": 1
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1067795575,
-   "full_name": "Ark-Repoleved/BDroid_X",
-   "owner": "Ark-Repoleved",
-   "avatar_url": "https://avatars.githubusercontent.com/u/167792817?v=4",
-   "description": "PC-free Browndust II Mod manager for Android",
-   "stars": 96,
-   "forks": 6,
-   "topics": [
-    "2",
-    "bd2",
-    "brown",
-    "brown-dust-2",
-    "browndust2",
-    "dust"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-23T18:45:53Z",
-   "created_at": "2025-10-01T12:01:06Z",
-   "license": "MIT"
-  },
-  "release": {
-   "id": 453747354,
-   "tag": "1.5.1",
-   "published_at": "2026-11-21T14:25:59Z",
    "prerelease": false,
    "apk_count": 1
   }
@@ -99307,14 +99307,14 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 462380822,
    "full_name": "djshaji/amp-rack",
    "owner": "djshaji",
    "avatar_url": "https://avatars.githubusercontent.com/u/17184025?v=4",
    "description": "Amp Rack is a Guitar / Voice Audio Effects Processor for Android. Amp Rack is an Open Source LADSPA Plugins Host for Android. More than 150 high quality audio plugins are available which can be added in any order to the audio effect chain t",
-   "stars": 94,
+   "stars": 95,
    "forks": 13,
    "topics": [
     "android",
@@ -99337,7 +99337,7 @@
    ],
    "archived": false,
    "default_branch": "main",
-   "updated_at": "2026-11-24T21:39:59Z",
+   "updated_at": "2026-11-26T06:56:46Z",
    "created_at": "2022-02-22T16:26:09Z",
    "license": "Apache-2.0"
   },
@@ -99392,7 +99392,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 212129355,
    "full_name": "aijason/RN_WanAndroid",
@@ -100271,7 +100271,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1182972202,
    "full_name": "1337Xcode/aimbuddy",
@@ -100279,7 +100279,7 @@
    "avatar_url": "https://avatars.githubusercontent.com/u/64787166?v=4",
    "description": "A fully on‑device Android‑native aim assistant",
    "stars": 93,
-   "forks": 29,
+   "forks": 30,
    "topics": [
     "ai",
     "ai-aim-assistant",
@@ -100295,7 +100295,7 @@
    ],
    "archived": false,
    "default_branch": "master",
-   "updated_at": "2026-11-23T19:53:16Z",
+   "updated_at": "2026-11-26T07:45:28Z",
    "created_at": "2026-03-16T06:23:19Z",
    "license": "Other"
   },
@@ -100549,6 +100549,49 @@
    "published_at": "2026-11-25T08:31:49Z",
    "prerelease": false,
    "apk_count": 3
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 778690973,
+   "full_name": "TheYogMehta/StrawVerse",
+   "owner": "TheYogMehta",
+   "avatar_url": "https://avatars.githubusercontent.com/u/84078595?v=4",
+   "description": "A fast, open-source anime and manga downloader for Windows, Linux, and Android with batch downloads, subtitles, multiple sources, quality selection, and MyAnimeList integration.",
+   "stars": 93,
+   "forks": 26,
+   "topics": [
+    "anime",
+    "anime-app",
+    "anime-download",
+    "anime-downloader",
+    "anime-manager",
+    "anime-manga",
+    "anime-scraper",
+    "batch-downloader",
+    "desktop-app",
+    "mal",
+    "manga",
+    "manga-downloader",
+    "mobile-app",
+    "myanimelist",
+    "open-source",
+    "video-downloader"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T01:27:23Z",
+   "created_at": "2024-03-28T07:58:43Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 446842680,
+   "tag": "v12.0.2",
+   "published_at": "2026-11-16T09:46:31Z",
+   "prerelease": false,
+   "apk_count": 8
   }
  },
  {
@@ -100990,49 +101033,6 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 778690973,
-   "full_name": "TheYogMehta/StrawVerse",
-   "owner": "TheYogMehta",
-   "avatar_url": "https://avatars.githubusercontent.com/u/84078595?v=4",
-   "description": "A fast, open-source anime and manga downloader for Windows, Linux, and Android with batch downloads, subtitles, multiple sources, quality selection, and MyAnimeList integration.",
-   "stars": 92,
-   "forks": 26,
-   "topics": [
-    "anime",
-    "anime-app",
-    "anime-download",
-    "anime-downloader",
-    "anime-manager",
-    "anime-manga",
-    "anime-scraper",
-    "batch-downloader",
-    "desktop-app",
-    "mal",
-    "manga",
-    "manga-downloader",
-    "mobile-app",
-    "myanimelist",
-    "open-source",
-    "video-downloader"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-24T09:49:09Z",
-   "created_at": "2024-03-28T07:58:43Z",
-   "license": "GPL-3.0"
-  },
-  "release": {
-   "id": 446842680,
-   "tag": "v12.0.2",
-   "published_at": "2026-11-16T09:46:31Z",
-   "prerelease": false,
-   "apk_count": 8
-  }
- },
- {
-  "schema": 1,
   "last_verified": "2026-11-26",
   "repo": {
    "id": 1103303890,
@@ -101452,6 +101452,32 @@
  },
  {
   "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1231471942,
+   "full_name": "xiangsu1145/Auto-aim_android-yolo",
+   "owner": "xiangsu1145",
+   "avatar_url": "https://avatars.githubusercontent.com/u/179441403?v=4",
+   "description": "安卓运行yolo模型进行图像识别",
+   "stars": 92,
+   "forks": 22,
+   "topics": [],
+   "archived": false,
+   "default_branch": "master",
+   "updated_at": "2026-11-27T11:55:34Z",
+   "created_at": "2026-05-07T01:56:14Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 354982314,
+   "tag": "v1.2.1",
+   "published_at": "2026-07-16T09:21:56Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
   "last_verified": "2026-11-27",
   "repo": {
    "id": 243924443,
@@ -101710,7 +101736,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 171195261,
    "full_name": "aarcangeli/Serious-Sam-Android",
@@ -101718,7 +101744,7 @@
    "avatar_url": "https://avatars.githubusercontent.com/u/538137?v=4",
    "description": "Porting of Serious Sam: The Second Encounter for android",
    "stars": 91,
-   "forks": 31,
+   "forks": 30,
    "topics": [
     "android",
     "cmake",
@@ -101996,7 +102022,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 657788937,
    "full_name": "j-jorge/bim",
@@ -102372,7 +102398,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 89148863,
    "full_name": "N3TC4T/Nearby-Live",
@@ -102808,32 +102834,6 @@
    "published_at": "2026-11-04T08:57:36Z",
    "prerelease": false,
    "apk_count": 18
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1231471942,
-   "full_name": "xiangsu1145/Auto-aim_android-yolo",
-   "owner": "xiangsu1145",
-   "avatar_url": "https://avatars.githubusercontent.com/u/179441403?v=4",
-   "description": "安卓运行yolo模型进行图像识别",
-   "stars": 90,
-   "forks": 22,
-   "topics": [],
-   "archived": false,
-   "default_branch": "master",
-   "updated_at": "2026-11-21T12:36:50Z",
-   "created_at": "2026-05-07T01:56:14Z",
-   "license": "GPL-3.0"
-  },
-  "release": {
-   "id": 354982314,
-   "tag": "v1.2.1",
-   "published_at": "2026-07-16T09:21:56Z",
-   "prerelease": false,
-   "apk_count": 1
   }
  },
  {
@@ -103783,6 +103783,114 @@
  },
  {
   "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1448377326,
+   "full_name": "Knikt/APL-TV",
+   "owner": "Knikt",
+   "avatar_url": "https://avatars.githubusercontent.com/u/64802253?v=4",
+   "description": "An Apple TV style IPTV player for Samsung (Tizen), LG (webOS) and Android TV. Your own M3U and Xtream playlists, in the style of APL Launcher.",
+   "stars": 89,
+   "forks": 18,
+   "topics": [
+    "alexa-skill",
+    "android-tv",
+    "apple-tv",
+    "epg",
+    "exoplayer",
+    "fire-tv",
+    "google-tv",
+    "iptv",
+    "iptv-player",
+    "lg-tv",
+    "lg-webos",
+    "m3u",
+    "samsung-tv",
+    "smart-tv",
+    "tizen",
+    "tvos",
+    "webos",
+    "xmltv",
+    "xtream",
+    "xtream-codes"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T06:49:34Z",
+   "created_at": "2026-11-06T14:43:10Z",
+   "license": "Other"
+  },
+  "release": {
+   "id": 461924449,
+   "tag": "v1.4.17",
+   "published_at": "2026-11-28T23:08:26Z",
+   "prerelease": false,
+   "apk_count": 8
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1445020189,
+   "full_name": "acnekot/frauddb",
+   "owner": "acnekot",
+   "avatar_url": "https://avatars.githubusercontent.com/u/103304427?v=4",
+   "description": "",
+   "stars": 89,
+   "forks": 11,
+   "topics": [
+    "android",
+    "forensics",
+    "hyperos",
+    "material-you",
+    "privacy",
+    "reverse-engineering",
+    "sqlite",
+    "xiaomi"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T02:01:51Z",
+   "created_at": "2026-11-04T01:21:32Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 433475346,
+   "tag": "v1.11.2",
+   "published_at": "2026-11-04T03:23:45Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1406848147,
+   "full_name": "aston314/hongguo-tv",
+   "owner": "aston314",
+   "avatar_url": "https://avatars.githubusercontent.com/u/2224932?v=4",
+   "description": "Android TV 客户端： 侧栏布局、Go 核心、GitHub Actions 多 ABI 构建",
+   "stars": 89,
+   "forks": 43,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T11:48:24Z",
+   "created_at": "2026-10-06T06:58:27Z",
+   "license": null
+  },
+  "release": {
+   "id": 461934635,
+   "tag": "v0.2.186",
+   "published_at": "2026-11-28T23:28:30Z",
+   "prerelease": false,
+   "apk_count": 8
+  }
+ },
+ {
+  "schema": 1,
   "last_verified": "2026-11-26",
   "repo": {
    "id": 93933467,
@@ -104135,7 +104243,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 35741384,
    "full_name": "lubomyr/uae4arm",
@@ -104152,16 +104260,16 @@
    "license": "GPL-2.0"
   },
   "release": {
-   "id": 455629699,
-   "tag": "1.0.10.4",
-   "published_at": "2026-11-23T15:42:48Z",
+   "id": 461634257,
+   "tag": "1.0.10.6",
+   "published_at": "2026-11-28T14:56:33Z",
    "prerelease": false,
    "apk_count": 1
   }
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 777838968,
    "full_name": "Division2BuildTool/division2buildtool.github.io",
@@ -105258,6 +105366,109 @@
  },
  {
   "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1438523495,
+   "full_name": "Yihua666666/dafeiyu-phone",
+   "owner": "Yihua666666",
+   "avatar_url": "https://avatars.githubusercontent.com/u/333035812?v=4",
+   "description": "A tiny autonomous whale-girl living on an idle Android phone. DeepSeek + AutoX.js + ntfy.",
+   "stars": 87,
+   "forks": 6,
+   "topics": [
+    "ai",
+    "ai-agent",
+    "android",
+    "autox",
+    "companion",
+    "deepseek",
+    "ntfy",
+    "whale-girl"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T06:17:19Z",
+   "created_at": "2026-10-29T14:20:40Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 435276309,
+   "tag": "v2.0.0",
+   "published_at": "2026-11-05T14:01:58Z",
+   "prerelease": false,
+   "apk_count": 5
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1346254241,
+   "full_name": "Wanderson-Magalhaes/blender_for_android",
+   "owner": "Wanderson-Magalhaes",
+   "avatar_url": "https://avatars.githubusercontent.com/u/60605512?v=4",
+   "description": "",
+   "stars": 87,
+   "forks": 10,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T19:43:14Z",
+   "created_at": "2026-08-25T14:44:17Z",
+   "license": "Other"
+  },
+  "release": {
+   "id": 453178284,
+   "tag": "v5.3.1-android",
+   "published_at": "2026-11-20T21:05:37Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1464056786,
+   "full_name": "batinium/gta-stories-recompiled",
+   "owner": "batinium",
+   "avatar_url": "https://avatars.githubusercontent.com/u/18719220?v=4",
+   "description": "GTA Liberty City Stories and Vice City Stories recompiled for PC (Windows, Mac) and Android, joined into one world, with a mod loader. Unofficial fan project: bring your own discs.",
+   "stars": 87,
+   "forks": 0,
+   "topics": [
+    "android",
+    "grand-theft-auto",
+    "gta",
+    "gta-lcs",
+    "gta-mods",
+    "gta-vcs",
+    "liberty-city-stories",
+    "mod-loader",
+    "pc-port",
+    "playstation-2",
+    "ps2",
+    "recompilation",
+    "reverse-engineering",
+    "static-recompilation",
+    "vice-city-stories"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T21:00:07Z",
+   "created_at": "2026-11-19T11:31:53Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 454365972,
+   "tag": "v0.3.2",
+   "published_at": "2026-11-22T10:29:30Z",
+   "prerelease": false,
+   "apk_count": 6
+  }
+ },
+ {
+  "schema": 1,
   "last_verified": "2026-11-26",
   "repo": {
    "id": 15100276,
@@ -105450,7 +105661,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 272156123,
    "full_name": "nihui/ncnn-android-benchmark",
@@ -105913,7 +106124,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1413791249,
    "full_name": "pht88888888/DSHAPP",
@@ -105944,41 +106155,6 @@
    "published_at": "2026-10-19T15:08:52Z",
    "prerelease": false,
    "apk_count": 2
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1438523495,
-   "full_name": "Yihua666666/dafeiyu-phone",
-   "owner": "Yihua666666",
-   "avatar_url": "https://avatars.githubusercontent.com/u/333035812?v=4",
-   "description": "A tiny autonomous whale-girl living on an idle Android phone. DeepSeek + AutoX.js + ntfy.",
-   "stars": 86,
-   "forks": 6,
-   "topics": [
-    "ai",
-    "ai-agent",
-    "android",
-    "autox",
-    "companion",
-    "deepseek",
-    "ntfy",
-    "whale-girl"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-23T16:23:17Z",
-   "created_at": "2026-10-29T14:20:40Z",
-   "license": "MIT"
-  },
-  "release": {
-   "id": 435276309,
-   "tag": "v2.0.0",
-   "published_at": "2026-11-05T14:01:58Z",
-   "prerelease": false,
-   "apk_count": 5
   }
  },
  {
@@ -106545,53 +106721,6 @@
    "published_at": "2026-03-22T11:51:54Z",
    "prerelease": false,
    "apk_count": 1
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-27",
-  "repo": {
-   "id": 1448377326,
-   "full_name": "Knikt/APL-TV",
-   "owner": "Knikt",
-   "avatar_url": "https://avatars.githubusercontent.com/u/64802253?v=4",
-   "description": "An Apple TV style IPTV player for Samsung (Tizen), LG (webOS) and Android TV. Your own M3U and Xtream playlists, in the style of APL Launcher.",
-   "stars": 86,
-   "forks": 16,
-   "topics": [
-    "alexa-skill",
-    "android-tv",
-    "apple-tv",
-    "epg",
-    "exoplayer",
-    "fire-tv",
-    "google-tv",
-    "iptv",
-    "iptv-player",
-    "lg-tv",
-    "lg-webos",
-    "m3u",
-    "samsung-tv",
-    "smart-tv",
-    "tizen",
-    "tvos",
-    "webos",
-    "xmltv",
-    "xtream",
-    "xtream-codes"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-27T02:32:01Z",
-   "created_at": "2026-11-06T14:43:10Z",
-   "license": "Other"
-  },
-  "release": {
-   "id": 458028362,
-   "tag": "v1.4.16",
-   "published_at": "2026-11-25T11:37:20Z",
-   "prerelease": false,
-   "apk_count": 8
   }
  },
  {
@@ -107403,7 +107532,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1111499279,
    "full_name": "JS8Call-improved/Android-port",
@@ -107423,41 +107552,6 @@
    "id": 426926755,
    "tag": "1.1-RELEASE",
    "published_at": "2026-10-28T16:39:25Z",
-   "prerelease": false,
-   "apk_count": 1
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1445020189,
-   "full_name": "acnekot/frauddb",
-   "owner": "acnekot",
-   "avatar_url": "https://avatars.githubusercontent.com/u/103304427?v=4",
-   "description": "",
-   "stars": 85,
-   "forks": 11,
-   "topics": [
-    "android",
-    "forensics",
-    "hyperos",
-    "material-you",
-    "privacy",
-    "reverse-engineering",
-    "sqlite",
-    "xiaomi"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-24T14:08:21Z",
-   "created_at": "2026-11-04T01:21:32Z",
-   "license": "MIT"
-  },
-  "release": {
-   "id": 433475346,
-   "tag": "v1.11.2",
-   "published_at": "2026-11-04T03:23:45Z",
    "prerelease": false,
    "apk_count": 1
   }
@@ -108929,32 +109023,6 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1406848147,
-   "full_name": "aston314/hongguo-tv",
-   "owner": "aston314",
-   "avatar_url": "https://avatars.githubusercontent.com/u/2224932?v=4",
-   "description": "Android TV 客户端： 侧栏布局、Go 核心、GitHub Actions 多 ABI 构建",
-   "stars": 83,
-   "forks": 40,
-   "topics": [],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-25T10:16:03Z",
-   "created_at": "2026-10-06T06:58:27Z",
-   "license": null
-  },
-  "release": {
-   "id": 458075573,
-   "tag": "v0.2.182",
-   "published_at": "2026-11-25T12:21:02Z",
-   "prerelease": false,
-   "apk_count": 8
-  }
- },
- {
-  "schema": 1,
   "last_verified": "2026-11-26",
   "repo": {
    "id": 365158478,
@@ -109959,7 +110027,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 242374168,
    "full_name": "mx0c/Android-BLE-Monitor",
@@ -110022,32 +110090,6 @@
    "published_at": "2026-10-18T18:21:12Z",
    "prerelease": false,
    "apk_count": 1
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1346254241,
-   "full_name": "Wanderson-Magalhaes/blender_for_android",
-   "owner": "Wanderson-Magalhaes",
-   "avatar_url": "https://avatars.githubusercontent.com/u/60605512?v=4",
-   "description": "",
-   "stars": 82,
-   "forks": 10,
-   "topics": [],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-23T10:07:51Z",
-   "created_at": "2026-08-25T14:44:17Z",
-   "license": "Other"
-  },
-  "release": {
-   "id": 453178284,
-   "tag": "v5.3.1-android",
-   "published_at": "2026-11-20T21:05:37Z",
-   "prerelease": false,
-   "apk_count": 2
   }
  },
  {
@@ -110286,6 +110328,50 @@
  },
  {
   "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1387487521,
+   "full_name": "st4rwhx/Resident-Evil-4-Native-Port",
+   "owner": "st4rwhx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/193801354?v=4",
+   "description": "Nightjar: Resident Evil 4 (GameCube) 100% native source port, byte-matching decompilation & standalone engine runtime for Android (32/64-bit), iOS (Metal), Windows, and Linux.",
+   "stars": 82,
+   "forks": 2,
+   "topics": [
+    "android",
+    "biohazard-4",
+    "cpp",
+    "decompilation",
+    "game-preservation",
+    "gamecube",
+    "ios",
+    "matching-decompilation",
+    "metal",
+    "native-port",
+    "nightjar",
+    "opengles",
+    "re4",
+    "recompilation",
+    "resident-evil-4",
+    "reverse-engineering",
+    "source-port"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T09:26:11Z",
+   "created_at": "2026-09-25T12:47:56Z",
+   "license": "CC0-1.0"
+  },
+  "release": {
+   "id": 452211209,
+   "tag": "nightly",
+   "published_at": "2026-11-20T02:55:11Z",
+   "prerelease": false,
+   "apk_count": 4
+  }
+ },
+ {
+  "schema": 1,
   "last_verified": "2026-11-27",
   "repo": {
    "id": 1385116635,
@@ -110375,7 +110461,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 821328497,
    "full_name": "Axixi2233/chiaki-android",
@@ -110689,7 +110775,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 2280621,
    "full_name": "zielmicha/freeciv-android",
@@ -110773,48 +110859,6 @@
    "published_at": "2026-05-25T20:46:13Z",
    "prerelease": false,
    "apk_count": 3
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1464056786,
-   "full_name": "batinium/gta-stories-recompiled",
-   "owner": "batinium",
-   "avatar_url": "https://avatars.githubusercontent.com/u/18719220?v=4",
-   "description": "GTA Liberty City Stories and Vice City Stories recompiled for PC (Windows, Mac) and Android, joined into one world, with a mod loader. Unofficial fan project: bring your own discs.",
-   "stars": 81,
-   "forks": 0,
-   "topics": [
-    "android",
-    "grand-theft-auto",
-    "gta",
-    "gta-lcs",
-    "gta-mods",
-    "gta-vcs",
-    "liberty-city-stories",
-    "mod-loader",
-    "pc-port",
-    "playstation-2",
-    "ps2",
-    "recompilation",
-    "reverse-engineering",
-    "static-recompilation",
-    "vice-city-stories"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-25T03:41:48Z",
-   "created_at": "2026-11-19T11:31:53Z",
-   "license": "GPL-3.0"
-  },
-  "release": {
-   "id": 454365972,
-   "tag": "v0.3.2",
-   "published_at": "2026-11-22T10:29:30Z",
-   "prerelease": false,
-   "apk_count": 6
   }
  },
  {
@@ -111127,7 +111171,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 767885319,
    "full_name": "micahlt/offsides",
@@ -111645,7 +111689,46 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1415744234,
+   "full_name": "khumam/gba-duo",
+   "owner": "khumam",
+   "avatar_url": "https://avatars.githubusercontent.com/u/43531752?v=4",
+   "description": "GBADuo is a Game Boy Advance, Game Boy Color and Game Boy player for dual-screen Android handhelds.",
+   "stars": 80,
+   "forks": 3,
+   "topics": [
+    "ayn-thor",
+    "emulator",
+    "emulator-frontend",
+    "gameboy",
+    "gameboy-advance",
+    "gameboy-advance-emulator",
+    "gameboy-color",
+    "gameboy-color-emulator",
+    "gameboy-emulator",
+    "gba",
+    "gbc",
+    "mgba"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T19:56:32Z",
+   "created_at": "2026-10-12T14:51:49Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 458827885,
+   "tag": "v1.0.3",
+   "published_at": "2026-11-26T01:12:53Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 100157046,
    "full_name": "qiuxiang/react-native-tuner",
@@ -112522,6 +112605,36 @@
  },
  {
   "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 381051890,
+   "full_name": "Liang2uv/sky",
+   "owner": "Liang2uv",
+   "avatar_url": "https://avatars.githubusercontent.com/u/44234771?v=4",
+   "description": "光遇弹琴脚本，自动弹琴（含安装包和乐谱）",
+   "stars": 79,
+   "forks": 15,
+   "topics": [
+    "android",
+    "autojs",
+    "sky"
+   ],
+   "archived": false,
+   "default_branch": "master",
+   "updated_at": "2026-11-27T03:24:47Z",
+   "created_at": "2021-06-28T14:02:32Z",
+   "license": null
+  },
+  "release": {
+   "id": 92999374,
+   "tag": "1.0.2",
+   "published_at": "2023-02-20T09:28:18Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
   "last_verified": "2026-11-27",
   "repo": {
    "id": 1138496445,
@@ -112860,36 +112973,6 @@
    "id": 29458172,
    "tag": "v1.0.0",
    "published_at": "2020-08-07T17:03:53Z",
-   "prerelease": false,
-   "apk_count": 1
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 381051890,
-   "full_name": "Liang2uv/sky",
-   "owner": "Liang2uv",
-   "avatar_url": "https://avatars.githubusercontent.com/u/44234771?v=4",
-   "description": "光遇弹琴脚本，自动弹琴（含安装包和乐谱）",
-   "stars": 78,
-   "forks": 15,
-   "topics": [
-    "android",
-    "autojs",
-    "sky"
-   ],
-   "archived": false,
-   "default_branch": "master",
-   "updated_at": "2026-10-27T11:37:39Z",
-   "created_at": "2021-06-28T14:02:32Z",
-   "license": null
-  },
-  "release": {
-   "id": 92999374,
-   "tag": "1.0.2",
-   "published_at": "2023-02-20T09:28:18Z",
    "prerelease": false,
    "apk_count": 1
   }
@@ -113421,6 +113504,42 @@
  },
  {
   "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1414144392,
+   "full_name": "iMrBurn/wwe12-pc",
+   "owner": "iMrBurn",
+   "avatar_url": "https://avatars.githubusercontent.com/u/267004884?v=4",
+   "description": "Static recompilation of WWE '12 (Xbox 360) for PC and Android. Native Vulkan / DirectX 12 / DirectX 11 renderer that still follows the Xbox 360 GPU model. Bring your own game.",
+   "stars": 78,
+   "forks": 2,
+   "topics": [
+    "android",
+    "directx12",
+    "modding",
+    "recompilation",
+    "static-recompilation",
+    "vulkan",
+    "wwe",
+    "wwe12",
+    "xbox360"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T21:05:40Z",
+   "created_at": "2026-10-11T09:02:22Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 453759093,
+   "tag": "v1.5.0",
+   "published_at": "2026-11-21T14:45:44Z",
+   "prerelease": false,
+   "apk_count": 3
+  }
+ },
+ {
+  "schema": 1,
   "last_verified": "2026-11-27",
   "repo": {
    "id": 120938884,
@@ -113468,7 +113587,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 802781638,
    "full_name": "cheese-framework/Cheese",
@@ -113763,7 +113882,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1384460165,
    "full_name": "YuutaTsubasa/ChaotixRecompiled",
@@ -114251,7 +114370,41 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1350256683,
+   "full_name": "fahim9778/GazBoard",
+   "owner": "fahim9778",
+   "avatar_url": "https://avatars.githubusercontent.com/u/26436023?v=4",
+   "description": "A free-form offline whiteboard for Windows, Linux, Android and macOS — pen, sticky notes, shapes, and Word / PowerPoint / PDF import you can write straight on top of. No account, no cloud. Hand a board to another computer on your own wifi i",
+   "stars": 77,
+   "forks": 14,
+   "topics": [
+    "canvas",
+    "digital-whiteboard",
+    "electron",
+    "note-taking-app",
+    "offline-first-app",
+    "teaching-tool",
+    "whiteboard"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-27T08:36:32Z",
+   "created_at": "2026-08-29T03:59:29Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 457592287,
+   "tag": "android-6.1.1-v1",
+   "published_at": "2026-11-25T02:52:47Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 636224161,
    "full_name": "Postroggy/OC_SORT_CPP",
@@ -114348,7 +114501,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 124941114,
    "full_name": "lopespm/arxiv-papers-mobile",
@@ -114923,6 +115076,43 @@
  },
  {
   "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1457641434,
+   "full_name": "PotatoRecomp/RE4Wii-Android",
+   "owner": "PotatoRecomp",
+   "avatar_url": "https://avatars.githubusercontent.com/u/352981382?v=4",
+   "description": "Unofficial Android port of Resident Evil 4 Wii edition (RB4E08): PowerPC statically recompiled to C++, no emulator on the phone. Port made by xu@shiinobu.",
+   "stars": 76,
+   "forks": 2,
+   "topics": [
+    "android",
+    "android-port",
+    "port",
+    "powerpc",
+    "recomp",
+    "recompiler",
+    "resident-evil-4",
+    "static-recompilation",
+    "vulkan",
+    "wii"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T18:57:23Z",
+   "created_at": "2026-11-14T10:35:29Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 454727854,
+   "tag": "v1.2",
+   "published_at": "2026-11-22T20:27:27Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
   "last_verified": "2026-11-27",
   "repo": {
    "id": 1106984566,
@@ -114979,7 +115169,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 391484033,
    "full_name": "OpenAHU/AHUTong",
@@ -115041,7 +115231,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1007180581,
    "full_name": "mpj1234/ncnn-yolov13-android",
@@ -115188,42 +115378,6 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1414144392,
-   "full_name": "iMrBurn/wwe12-pc",
-   "owner": "iMrBurn",
-   "avatar_url": "https://avatars.githubusercontent.com/u/267004884?v=4",
-   "description": "Static recompilation of WWE '12 (Xbox 360) for PC and Android. Native Vulkan / DirectX 12 / DirectX 11 renderer that still follows the Xbox 360 GPU model. Bring your own game.",
-   "stars": 75,
-   "forks": 1,
-   "topics": [
-    "android",
-    "directx12",
-    "modding",
-    "recompilation",
-    "static-recompilation",
-    "vulkan",
-    "wwe",
-    "wwe12",
-    "xbox360"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-21T15:47:25Z",
-   "created_at": "2026-10-11T09:02:22Z",
-   "license": "GPL-3.0"
-  },
-  "release": {
-   "id": 453759093,
-   "tag": "v1.5.0",
-   "published_at": "2026-11-21T14:45:44Z",
-   "prerelease": false,
-   "apk_count": 3
-  }
- },
- {
-  "schema": 1,
   "last_verified": "2026-11-24",
   "repo": {
    "id": 1389208876,
@@ -115302,40 +115456,6 @@
    "id": 95322936,
    "tag": "v4.0.11",
    "published_at": "2023-03-12T17:54:16Z",
-   "prerelease": false,
-   "apk_count": 2
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1350256683,
-   "full_name": "fahim9778/GazBoard",
-   "owner": "fahim9778",
-   "avatar_url": "https://avatars.githubusercontent.com/u/26436023?v=4",
-   "description": "A free-form offline whiteboard for Windows, Linux, Android and macOS — pen, sticky notes, shapes, and Word / PowerPoint / PDF import you can write straight on top of. No account, no cloud. Hand a board to another computer on your own wifi i",
-   "stars": 75,
-   "forks": 14,
-   "topics": [
-    "canvas",
-    "digital-whiteboard",
-    "electron",
-    "note-taking-app",
-    "offline-first-app",
-    "teaching-tool",
-    "whiteboard"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-24T11:39:58Z",
-   "created_at": "2026-08-29T03:59:29Z",
-   "license": "MIT"
-  },
-  "release": {
-   "id": 457592287,
-   "tag": "android-6.1.1-v1",
-   "published_at": "2026-11-25T02:52:47Z",
    "prerelease": false,
    "apk_count": 2
   }
@@ -115606,6 +115726,66 @@
  },
  {
   "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1431760220,
+   "full_name": "PateeerQ/FreedomUniteRecomp",
+   "owner": "PateeerQ",
+   "avatar_url": "https://avatars.githubusercontent.com/u/72560259?v=4",
+   "description": "AI Driven Project to Port Monster Hunter Freedom Unite Natively on Windows and Android, Multiplayer Supports across Platform and Regions.",
+   "stars": 75,
+   "forks": 0,
+   "topics": [
+    "android-port",
+    "mhfu",
+    "monster-hunter",
+    "monster-hunter-freedom-unite",
+    "pc-port",
+    "psprecomp",
+    "recompilation"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T21:30:23Z",
+   "created_at": "2026-10-24T03:02:22Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 461383064,
+   "tag": "v0.5.1",
+   "published_at": "2026-11-28T07:32:05Z",
+   "prerelease": false,
+   "apk_count": 4
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1387695060,
+   "full_name": "moli-xia/fishwallpaper",
+   "owner": "moli-xia",
+   "avatar_url": "https://avatars.githubusercontent.com/u/88707088?v=4",
+   "description": "碧池观鱼 · 锦鲤池塘动态壁纸（macOS / Windows / Android / Web）",
+   "stars": 75,
+   "forks": 25,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T12:06:05Z",
+   "created_at": "2026-09-25T14:45:38Z",
+   "license": null
+  },
+  "release": {
+   "id": 396707453,
+   "tag": "v1.2.1",
+   "published_at": "2026-09-25T15:07:41Z",
+   "prerelease": false,
+   "apk_count": 5
+  }
+ },
+ {
+  "schema": 1,
   "last_verified": "2026-11-26",
   "repo": {
    "id": 570567063,
@@ -115679,7 +115859,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 274129933,
    "full_name": "ZYFDroid/epub-android",
@@ -115962,7 +116142,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-27",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1312282214,
    "full_name": "laxxx-lab/lx-family-planner",
@@ -116006,7 +116186,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1040597754,
    "full_name": "nihui/ncnn-android-piper",
@@ -116072,89 +116252,6 @@
    "published_at": "2026-11-13T21:00:43Z",
    "prerelease": false,
    "apk_count": 1
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1415744234,
-   "full_name": "khumam/gba-duo",
-   "owner": "khumam",
-   "avatar_url": "https://avatars.githubusercontent.com/u/43531752?v=4",
-   "description": "GBADuo is a Game Boy Advance, Game Boy Color and Game Boy player for dual-screen Android handhelds.",
-   "stars": 74,
-   "forks": 3,
-   "topics": [
-    "ayn-thor",
-    "emulator",
-    "emulator-frontend",
-    "gameboy",
-    "gameboy-advance",
-    "gameboy-advance-emulator",
-    "gameboy-color",
-    "gameboy-color-emulator",
-    "gameboy-emulator",
-    "gba",
-    "gbc",
-    "mgba"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-25T03:05:52Z",
-   "created_at": "2026-10-12T14:51:49Z",
-   "license": "GPL-3.0"
-  },
-  "release": {
-   "id": 457536373,
-   "tag": "v1.0.2",
-   "published_at": "2026-11-25T01:27:30Z",
-   "prerelease": false,
-   "apk_count": 1
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1387487521,
-   "full_name": "st4rwhx/Resident-Evil-4-Native-Port",
-   "owner": "st4rwhx",
-   "avatar_url": "https://avatars.githubusercontent.com/u/193801354?v=4",
-   "description": "Nightjar: Resident Evil 4 (GameCube) 100% native source port, byte-matching decompilation & standalone engine runtime for Android (32/64-bit), iOS (Metal), Windows, and Linux.",
-   "stars": 74,
-   "forks": 2,
-   "topics": [
-    "android",
-    "biohazard-4",
-    "cpp",
-    "decompilation",
-    "game-preservation",
-    "gamecube",
-    "ios",
-    "matching-decompilation",
-    "metal",
-    "native-port",
-    "nightjar",
-    "opengles",
-    "re4",
-    "recompilation",
-    "resident-evil-4",
-    "reverse-engineering",
-    "source-port"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-25T09:01:28Z",
-   "created_at": "2026-09-25T12:47:56Z",
-   "license": "CC0-1.0"
-  },
-  "release": {
-   "id": 452211209,
-   "tag": "nightly",
-   "published_at": "2026-11-20T02:55:11Z",
-   "prerelease": false,
-   "apk_count": 5
   }
  },
  {
@@ -116438,6 +116535,44 @@
  },
  {
   "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1281220980,
+   "full_name": "henrikekblad/codelight",
+   "owner": "henrikekblad",
+   "avatar_url": "https://avatars.githubusercontent.com/u/5717075?v=4",
+   "description": "Multi-agent remote dashboard for Claude Code, Copilot, and Codex. Approve permissions, answer questions, and monitor token usage in real-time from a GeekMagic screen, Android widget, GNOME Shell, or VS Code.",
+   "stars": 74,
+   "forks": 8,
+   "topics": [
+    "android-widget",
+    "anthropic",
+    "claude-code",
+    "codex",
+    "copilot",
+    "esp8266",
+    "geekmagic-ultra",
+    "gnome-extension",
+    "hardware-monitor",
+    "llm",
+    "platformio"
+   ],
+   "archived": false,
+   "default_branch": "master",
+   "updated_at": "2026-11-26T02:32:48Z",
+   "created_at": "2026-06-26T10:38:39Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 457453843,
+   "tag": "v1.8.6",
+   "published_at": "2026-11-24T23:23:05Z",
+   "prerelease": false,
+   "apk_count": 5
+  }
+ },
+ {
+  "schema": 1,
   "last_verified": "2026-11-27",
   "repo": {
    "id": 1166091147,
@@ -116597,45 +116732,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1281220980,
-   "full_name": "henrikekblad/codelight",
-   "owner": "henrikekblad",
-   "avatar_url": "https://avatars.githubusercontent.com/u/5717075?v=4",
-   "description": "Multi-agent remote dashboard for Claude Code, Copilot, and Codex. Approve permissions, answer questions, and monitor token usage in real-time from a GeekMagic screen, Android widget, GNOME Shell, or VS Code.",
-   "stars": 73,
-   "forks": 8,
-   "topics": [
-    "android-widget",
-    "anthropic",
-    "claude-code",
-    "codex",
-    "copilot",
-    "esp8266",
-    "geekmagic-ultra",
-    "gnome-extension",
-    "hardware-monitor",
-    "llm",
-    "platformio"
-   ],
-   "archived": false,
-   "default_branch": "master",
-   "updated_at": "2026-11-10T10:36:21Z",
-   "created_at": "2026-06-26T10:38:39Z",
-   "license": "MIT"
-  },
-  "release": {
-   "id": 457453843,
-   "tag": "v1.8.6",
-   "published_at": "2026-11-24T23:23:05Z",
-   "prerelease": false,
-   "apk_count": 5
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1134680162,
    "full_name": "viik4/iisu-asset-tool",
@@ -117198,6 +117295,32 @@
  },
  {
   "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1134702789,
+   "full_name": "Olsc/Android_ORB-SLAM2s",
+   "owner": "Olsc",
+   "avatar_url": "https://avatars.githubusercontent.com/u/50769145?v=4",
+   "description": "Make all Android phones capable of SLAM, point cloud scanning, and relocalization projects.",
+   "stars": 73,
+   "forks": 10,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-27T09:53:52Z",
+   "created_at": "2026-01-15T04:40:02Z",
+   "license": "Other"
+  },
+  "release": {
+   "id": 460528237,
+   "tag": "v0.0.15",
+   "published_at": "2026-11-27T12:02:39Z",
+   "prerelease": false,
+   "apk_count": 3
+  }
+ },
+ {
+  "schema": 1,
   "last_verified": "2026-11-26",
   "repo": {
    "id": 1236717253,
@@ -117498,67 +117621,6 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1134702789,
-   "full_name": "Olsc/Android_ORB-SLAM2s",
-   "owner": "Olsc",
-   "avatar_url": "https://avatars.githubusercontent.com/u/50769145?v=4",
-   "description": "Make all Android phones capable of SLAM, point cloud scanning, and relocalization projects.",
-   "stars": 72,
-   "forks": 10,
-   "topics": [],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-25T07:08:42Z",
-   "created_at": "2026-01-15T04:40:02Z",
-   "license": "Other"
-  },
-  "release": {
-   "id": 456726499,
-   "tag": "v0.0.14",
-   "published_at": "2026-11-24T12:51:42Z",
-   "prerelease": false,
-   "apk_count": 3
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1317066828,
-   "full_name": "sidinsearch/AgentCall",
-   "owner": "sidinsearch",
-   "avatar_url": "https://avatars.githubusercontent.com/u/29821792?v=4",
-   "description": "Let your AI make real phone calls from your own phone . Cellular call gateway for Android, Windows, Linux, Hermes, and OpenClaw.",
-   "stars": 72,
-   "forks": 22,
-   "topics": [
-    "android",
-    "electron",
-    "hermes",
-    "magisk",
-    "mcp",
-    "openclaw",
-    "telephony",
-    "usb"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-24T11:09:07Z",
-   "created_at": "2026-07-30T09:06:49Z",
-   "license": "AGPL-3.0"
-  },
-  "release": {
-   "id": 363846432,
-   "tag": "v1.0.1",
-   "published_at": "2026-08-02T17:23:08Z",
-   "prerelease": false,
-   "apk_count": 4
-  }
- },
- {
-  "schema": 1,
   "last_verified": "2026-11-26",
   "repo": {
    "id": 850326047,
@@ -117821,6 +117883,67 @@
  },
  {
   "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 864823369,
+   "full_name": "mr-bogey/TouchTool",
+   "owner": "mr-bogey",
+   "avatar_url": "https://avatars.githubusercontent.com/u/25943429?v=4",
+   "description": "使用Android无障碍功能来帮助用户点击。蓝图式任务编辑",
+   "stars": 72,
+   "forks": 18,
+   "topics": [],
+   "archived": false,
+   "default_branch": "master",
+   "updated_at": "2026-11-28T07:06:25Z",
+   "created_at": "2024-09-29T09:03:22Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 418067509,
+   "tag": "2026-10-20",
+   "published_at": "2026-10-20T06:34:01Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1317066828,
+   "full_name": "sidinsearch/AgentCall",
+   "owner": "sidinsearch",
+   "avatar_url": "https://avatars.githubusercontent.com/u/29821792?v=4",
+   "description": "Let your AI make real phone calls from your own phone . Cellular call gateway for Android, Windows, Linux, Hermes, and OpenClaw.",
+   "stars": 71,
+   "forks": 24,
+   "topics": [
+    "android",
+    "electron",
+    "hermes",
+    "magisk",
+    "mcp",
+    "openclaw",
+    "telephony",
+    "usb"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T14:48:14Z",
+   "created_at": "2026-07-30T09:06:49Z",
+   "license": "AGPL-3.0"
+  },
+  "release": {
+   "id": 363846432,
+   "tag": "v1.0.1",
+   "published_at": "2026-08-02T17:23:08Z",
+   "prerelease": false,
+   "apk_count": 4
+  }
+ },
+ {
+  "schema": 1,
   "last_verified": "2026-11-26",
   "repo": {
    "id": 565400839,
@@ -117995,7 +118118,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 177186233,
    "full_name": "coreyphillips/moonshine",
@@ -118086,7 +118209,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 199529853,
    "full_name": "daniele-rapagnani/alephone-android",
@@ -118179,32 +118302,6 @@
    "id": 78076882,
    "tag": "v1.0.1",
    "published_at": "2022-09-25T16:43:04Z",
-   "prerelease": false,
-   "apk_count": 1
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 864823369,
-   "full_name": "mr-bogey/TouchTool",
-   "owner": "mr-bogey",
-   "avatar_url": "https://avatars.githubusercontent.com/u/25943429?v=4",
-   "description": "使用Android无障碍功能来帮助用户点击。蓝图式任务编辑",
-   "stars": 71,
-   "forks": 18,
-   "topics": [],
-   "archived": false,
-   "default_branch": "master",
-   "updated_at": "2026-11-16T11:00:28Z",
-   "created_at": "2024-09-29T09:03:22Z",
-   "license": "GPL-3.0"
-  },
-  "release": {
-   "id": 418067509,
-   "tag": "2026-10-20",
-   "published_at": "2026-10-20T06:34:01Z",
    "prerelease": false,
    "apk_count": 1
   }
@@ -118852,7 +118949,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 283270176,
    "full_name": "Oknolaz/vasisualy",
@@ -119078,7 +119175,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1322243816,
    "full_name": "tuxKOH/GPT-SoViTs-android",
@@ -119138,40 +119235,6 @@
    "id": 402460181,
    "tag": "v1.6.1",
    "published_at": "2026-10-03T10:34:35Z",
-   "prerelease": false,
-   "apk_count": 3
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1431760220,
-   "full_name": "PateeerQ/FreedomUniteRecomp",
-   "owner": "PateeerQ",
-   "avatar_url": "https://avatars.githubusercontent.com/u/72560259?v=4",
-   "description": "AI Driven Project to Port Monster Hunter Freedom Unite Natively on Windows and Android, Multiplayer Supports across Platform and Regions.",
-   "stars": 70,
-   "forks": 0,
-   "topics": [
-    "android-port",
-    "mhfu",
-    "monster-hunter",
-    "monster-hunter-freedom-unite",
-    "pc-port",
-    "psprecomp",
-    "recompilation"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-24T17:58:23Z",
-   "created_at": "2026-10-24T03:02:22Z",
-   "license": "GPL-3.0"
-  },
-  "release": {
-   "id": 448396460,
-   "tag": "v0.4.9",
-   "published_at": "2026-11-17T09:27:50Z",
    "prerelease": false,
    "apk_count": 3
   }
@@ -119873,7 +119936,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1358710970,
    "full_name": "ZloiKILLER/nfs3recompiled-android",
@@ -119893,43 +119956,6 @@
    "id": 433501886,
    "tag": "v0.78",
    "published_at": "2026-11-04T04:07:46Z",
-   "prerelease": false,
-   "apk_count": 1
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1457641434,
-   "full_name": "PotatoRecomp/RE4Wii-Android",
-   "owner": "PotatoRecomp",
-   "avatar_url": "https://avatars.githubusercontent.com/u/352981382?v=4",
-   "description": "Unofficial Android port of Resident Evil 4 Wii edition (RB4E08): PowerPC statically recompiled to C++, no emulator on the phone. Port made by xu@shiinobu.",
-   "stars": 69,
-   "forks": 0,
-   "topics": [
-    "android",
-    "android-port",
-    "port",
-    "powerpc",
-    "recomp",
-    "recompiler",
-    "resident-evil-4",
-    "static-recompilation",
-    "vulkan",
-    "wii"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-25T10:12:04Z",
-   "created_at": "2026-11-14T10:35:29Z",
-   "license": "GPL-3.0"
-  },
-  "release": {
-   "id": 454727854,
-   "tag": "v1.2",
-   "published_at": "2026-11-22T20:27:27Z",
    "prerelease": false,
    "apk_count": 1
   }
@@ -119970,6 +119996,32 @@
    "published_at": "2026-11-17T16:48:44Z",
    "prerelease": false,
    "apk_count": 15
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1449953540,
+   "full_name": "Brandon04Gonzalez/nier-android",
+   "owner": "Brandon04Gonzalez",
+   "avatar_url": "https://avatars.githubusercontent.com/u/171833918?v=4",
+   "description": "NieR:Automata for Android: a native port that runs your own dump, prepared on the phone (the APK holds no game code or data)",
+   "stars": 69,
+   "forks": 7,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T00:09:59Z",
+   "created_at": "2026-11-08T03:54:20Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 447090959,
+   "tag": "v0.2.7",
+   "published_at": "2026-11-16T13:39:05Z",
+   "prerelease": false,
+   "apk_count": 1
   }
  },
  {
@@ -120048,7 +120100,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-27",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 182060921,
    "full_name": "DimensionDev/TesserPG-Android",
@@ -120228,32 +120280,6 @@
   "schema": 1,
   "last_verified": "2026-11-25",
   "repo": {
-   "id": 1387695060,
-   "full_name": "moli-xia/fishwallpaper",
-   "owner": "moli-xia",
-   "avatar_url": "https://avatars.githubusercontent.com/u/88707088?v=4",
-   "description": "碧池观鱼 · 锦鲤池塘动态壁纸（macOS / Windows / Android / Web）",
-   "stars": 68,
-   "forks": 22,
-   "topics": [],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-23T04:56:01Z",
-   "created_at": "2026-09-25T14:45:38Z",
-   "license": null
-  },
-  "release": {
-   "id": 396707453,
-   "tag": "v1.2.1",
-   "published_at": "2026-09-25T15:07:41Z",
-   "prerelease": false,
-   "apk_count": 5
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
    "id": 1371253848,
    "full_name": "xiazhi88/dshgo",
    "owner": "xiazhi88",
@@ -120365,6 +120391,53 @@
    "published_at": "2026-11-22T00:26:56Z",
    "prerelease": false,
    "apk_count": 5
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 937114323,
+   "full_name": "jabrailkhalil/clickntranslate",
+   "owner": "jabrailkhalil",
+   "avatar_url": "https://avatars.githubusercontent.com/u/78273416?v=4",
+   "description": "Free, open-source screen translator and OCR for Windows, macOS, Linux and Android. Translate games, images, selected text and documents with online services, offline models or your own API.",
+   "stars": 68,
+   "forks": 5,
+   "topics": [
+    "android",
+    "argos-translate",
+    "clipboard",
+    "game-translation",
+    "hotkeys",
+    "image-translation",
+    "kotlin",
+    "linux",
+    "macos",
+    "ocr",
+    "offline-translation",
+    "pyqt5",
+    "python",
+    "rapidocr",
+    "real-time-translation",
+    "screen-capture",
+    "screen-translation",
+    "tesseract",
+    "translation",
+    "windows"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-26T00:15:20Z",
+   "created_at": "2025-02-22T11:20:55Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 421036522,
+   "tag": "v1.8.2",
+   "published_at": "2026-10-22T19:39:01Z",
+   "prerelease": false,
+   "apk_count": 15
   }
  },
  {
@@ -120620,7 +120693,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1282176823,
    "full_name": "Ctrl-Creeper/hermes-phone-agent",
@@ -120628,11 +120701,11 @@
    "avatar_url": "https://avatars.githubusercontent.com/u/190502953?v=4",
    "description": "Let your Hermes to control Android phone (Wechat optimize)!",
    "stars": 67,
-   "forks": 17,
+   "forks": 18,
    "topics": [],
    "archived": false,
    "default_branch": "main",
-   "updated_at": "2026-11-25T05:15:13Z",
+   "updated_at": "2026-11-27T04:35:01Z",
    "created_at": "2026-06-27T12:26:50Z",
    "license": "AGPL-3.0"
   },
@@ -121131,32 +121204,6 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1449953540,
-   "full_name": "Brandon04Gonzalez/nier-android",
-   "owner": "Brandon04Gonzalez",
-   "avatar_url": "https://avatars.githubusercontent.com/u/171833918?v=4",
-   "description": "NieR:Automata for Android: a native port that runs your own dump, prepared on the phone (the APK holds no game code or data)",
-   "stars": 66,
-   "forks": 6,
-   "topics": [],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-23T11:00:53Z",
-   "created_at": "2026-11-08T03:54:20Z",
-   "license": "MIT"
-  },
-  "release": {
-   "id": 447090959,
-   "tag": "v0.2.7",
-   "published_at": "2026-11-16T13:39:05Z",
-   "prerelease": false,
-   "apk_count": 1
-  }
- },
- {
-  "schema": 1,
   "last_verified": "2026-11-24",
   "repo": {
    "id": 1285053911,
@@ -121265,6 +121312,52 @@
    "published_at": "2026-03-13T15:34:55Z",
    "prerelease": false,
    "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1342657905,
+   "full_name": "krishna3163/best-root-apps-for-android",
+   "owner": "krishna3163",
+   "avatar_url": "https://avatars.githubusercontent.com/u/96763880?v=4",
+   "description": "Curated directory of Android root apps, Magisk, KernelSU, LSPosed modules, system tools, privacy utilities, and no-root Shizuku apps.",
+   "stars": 66,
+   "forks": 2,
+   "topics": [
+    "android",
+    "android-modules",
+    "android-root",
+    "android-tools",
+    "kernelsu",
+    "kernelsu-module",
+    "kernelsu-modules",
+    "lsposed",
+    "lsposed-module",
+    "magisk",
+    "magisk-manager",
+    "magisk-module",
+    "magisk-module-repo",
+    "magisk-modules",
+    "root-apps",
+    "shizuku",
+    "shizuku-android",
+    "zygisk",
+    "zygisk-module"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T21:48:58Z",
+   "created_at": "2026-08-22T09:33:10Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 448835656,
+   "tag": "sukisu-ultra-v3.0.0",
+   "published_at": "2026-11-17T15:37:21Z",
+   "prerelease": false,
+   "apk_count": 8
   }
  },
  {
@@ -121640,53 +121733,6 @@
    "published_at": "2026-11-07T14:43:14Z",
    "prerelease": false,
    "apk_count": 3
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 937114323,
-   "full_name": "jabrailkhalil/clickntranslate",
-   "owner": "jabrailkhalil",
-   "avatar_url": "https://avatars.githubusercontent.com/u/78273416?v=4",
-   "description": "Free, open-source screen translator and OCR for Windows, macOS, Linux and Android. Translate games, images, selected text and documents with online services, offline models or your own API.",
-   "stars": 65,
-   "forks": 4,
-   "topics": [
-    "android",
-    "argos-translate",
-    "clipboard",
-    "game-translation",
-    "hotkeys",
-    "image-translation",
-    "kotlin",
-    "linux",
-    "macos",
-    "ocr",
-    "offline-translation",
-    "pyqt5",
-    "python",
-    "rapidocr",
-    "real-time-translation",
-    "screen-capture",
-    "screen-translation",
-    "tesseract",
-    "translation",
-    "windows"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-24T17:13:16Z",
-   "created_at": "2025-02-22T11:20:55Z",
-   "license": "GPL-3.0"
-  },
-  "release": {
-   "id": 421036522,
-   "tag": "v1.8.2",
-   "published_at": "2026-10-22T19:39:01Z",
-   "prerelease": false,
-   "apk_count": 15
   }
  },
  {
@@ -122462,52 +122508,6 @@
    "published_at": "2026-10-20T13:44:16Z",
    "prerelease": false,
    "apk_count": 1
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1342657905,
-   "full_name": "krishna3163/best-root-apps-for-android",
-   "owner": "krishna3163",
-   "avatar_url": "https://avatars.githubusercontent.com/u/96763880?v=4",
-   "description": "Curated directory of Android root apps, Magisk, KernelSU, LSPosed modules, system tools, privacy utilities, and no-root Shizuku apps.",
-   "stars": 63,
-   "forks": 1,
-   "topics": [
-    "android",
-    "android-modules",
-    "android-root",
-    "android-tools",
-    "kernelsu",
-    "kernelsu-module",
-    "kernelsu-modules",
-    "lsposed",
-    "lsposed-module",
-    "magisk",
-    "magisk-manager",
-    "magisk-module",
-    "magisk-module-repo",
-    "magisk-modules",
-    "root-apps",
-    "shizuku",
-    "shizuku-android",
-    "zygisk",
-    "zygisk-module"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-24T00:22:19Z",
-   "created_at": "2026-08-22T09:33:10Z",
-   "license": "MIT"
-  },
-  "release": {
-   "id": 448835656,
-   "tag": "sukisu-ultra-v3.0.0",
-   "published_at": "2026-11-17T15:37:21Z",
-   "prerelease": false,
-   "apk_count": 8
   }
  },
  {
@@ -123955,6 +123955,76 @@
  },
  {
   "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1195125436,
+   "full_name": "vladimir120307-droid/yandex-music-downloader",
+   "owner": "vladimir120307-droid",
+   "avatar_url": "https://avatars.githubusercontent.com/u/239511517?v=4",
+   "description": "Скачивай музыку с Яндекс.Музыки в FLAC и MP3 с обложкой, тегами и текстом песни: расширение для браузера, программа для Windows и приложение для Android. А ещё YouTube, SoundCloud, Bandcamp, VK и 1800+ сайтов.",
+   "stars": 61,
+   "forks": 6,
+   "topics": [
+    "android",
+    "bandcamp-downloader",
+    "chrome-extension",
+    "downloader",
+    "edge-extension",
+    "flac",
+    "kotlin",
+    "mp3",
+    "music-downloader",
+    "pyside6",
+    "soundcloud-downloader",
+    "windows-7",
+    "yandex-browser",
+    "yandex-music",
+    "yandex-music-downloader",
+    "youtube-downloader",
+    "yt-dlp"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T02:17:26Z",
+   "created_at": "2026-03-29T08:57:57Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 459696587,
+   "tag": "v3.14.2.1",
+   "published_at": "2026-11-26T17:04:52Z",
+   "prerelease": false,
+   "apk_count": 4
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1449242420,
+   "full_name": "JinShichang/codex-desktop-android",
+   "owner": "JinShichang",
+   "avatar_url": "https://avatars.githubusercontent.com/u/11838132?v=4",
+   "description": "",
+   "stars": 61,
+   "forks": 17,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T06:38:35Z",
+   "created_at": "2026-11-07T10:17:37Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 456386509,
+   "tag": "v85",
+   "published_at": "2026-11-24T06:39:55Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
   "last_verified": "2026-11-27",
   "repo": {
    "id": 1119496840,
@@ -124107,7 +124177,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 391951917,
    "full_name": "lyc8503/jjwxcCrawler",
@@ -124419,6 +124489,36 @@
    "published_at": "2026-10-22T15:22:28Z",
    "prerelease": false,
    "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1411079258,
+   "full_name": "james2doyle/ffta-recomp",
+   "owner": "james2doyle",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1425304?v=4",
+   "description": "Native recompilation of Final Fantasy Tactics Advance with shaders, post-processing, haptics/rumble, and native Android support",
+   "stars": 60,
+   "forks": 3,
+   "topics": [
+    "android",
+    "gba",
+    "recompilation"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-26T13:45:52Z",
+   "created_at": "2026-10-09T00:04:27Z",
+   "license": "Other"
+  },
+  "release": {
+   "id": 456004946,
+   "tag": "v2.2",
+   "published_at": "2026-11-23T21:31:11Z",
+   "prerelease": false,
+   "apk_count": 5
   }
  },
  {
@@ -124942,7 +125042,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1335088974,
    "full_name": "StardustChocolate/lucima-tools",
@@ -124950,7 +125050,7 @@
    "avatar_url": "https://avatars.githubusercontent.com/u/77767788?v=4",
    "description": "LucimaTools · 璐茜玛的深层幻影 是一个致力于降低星陨玩家日常肝度的开源项目。提供开箱即用的自动任务，告别繁琐的日常，将更多时间用于研究配队、水群，或者陪伴重要的人~❤",
    "stars": 59,
-   "forks": 6,
+   "forks": 7,
    "topics": [
     "android",
     "arkrecode",
@@ -124995,50 +125095,6 @@
    "published_at": "2026-09-25T02:40:52Z",
    "prerelease": false,
    "apk_count": 1
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1195125436,
-   "full_name": "vladimir120307-droid/yandex-music-downloader",
-   "owner": "vladimir120307-droid",
-   "avatar_url": "https://avatars.githubusercontent.com/u/239511517?v=4",
-   "description": "Скачивай музыку с Яндекс.Музыки в FLAC и MP3 с обложкой, тегами и текстом песни: расширение для браузера, программа для Windows и приложение для Android. А ещё YouTube, SoundCloud, Bandcamp, VK и 1800+ сайтов.",
-   "stars": 59,
-   "forks": 6,
-   "topics": [
-    "android",
-    "bandcamp-downloader",
-    "chrome-extension",
-    "downloader",
-    "edge-extension",
-    "flac",
-    "kotlin",
-    "mp3",
-    "music-downloader",
-    "pyside6",
-    "soundcloud-downloader",
-    "windows-7",
-    "yandex-browser",
-    "yandex-music",
-    "yandex-music-downloader",
-    "youtube-downloader",
-    "yt-dlp"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-22T16:51:05Z",
-   "created_at": "2026-03-29T08:57:57Z",
-   "license": "MIT"
-  },
-  "release": {
-   "id": 446306012,
-   "tag": "v3.14.2",
-   "published_at": "2026-11-15T19:25:21Z",
-   "prerelease": false,
-   "apk_count": 4
   }
  },
  {
@@ -125717,36 +125773,6 @@
    "published_at": "2026-10-24T04:41:47Z",
    "prerelease": false,
    "apk_count": 2
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1411079258,
-   "full_name": "james2doyle/ffta-recomp",
-   "owner": "james2doyle",
-   "avatar_url": "https://avatars.githubusercontent.com/u/1425304?v=4",
-   "description": "Native recompilation of Final Fantasy Tactics Advance with shaders, post-processing, haptics/rumble, and native Android support",
-   "stars": 58,
-   "forks": 3,
-   "topics": [
-    "android",
-    "gba",
-    "recompilation"
-   ],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-25T06:54:39Z",
-   "created_at": "2026-10-09T00:04:27Z",
-   "license": "Other"
-  },
-  "release": {
-   "id": 456004946,
-   "tag": "v2.2",
-   "published_at": "2026-11-23T21:31:11Z",
-   "prerelease": false,
-   "apk_count": 5
   }
  },
  {
@@ -128281,32 +128307,6 @@
    "published_at": "2026-11-23T06:54:40Z",
    "prerelease": false,
    "apk_count": 4
-  }
- },
- {
-  "schema": 1,
-  "last_verified": "2026-11-25",
-  "repo": {
-   "id": 1449242420,
-   "full_name": "JinShichang/codex-desktop-android",
-   "owner": "JinShichang",
-   "avatar_url": "https://avatars.githubusercontent.com/u/11838132?v=4",
-   "description": "",
-   "stars": 54,
-   "forks": 15,
-   "topics": [],
-   "archived": false,
-   "default_branch": "main",
-   "updated_at": "2026-11-25T11:06:58Z",
-   "created_at": "2026-11-07T10:17:37Z",
-   "license": "GPL-3.0"
-  },
-  "release": {
-   "id": 456386509,
-   "tag": "v85",
-   "published_at": "2026-11-24T06:39:55Z",
-   "prerelease": false,
-   "apk_count": 1
   }
  },
  {
@@ -322509,7 +322509,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1196063875,
    "full_name": "almamun252/Nikhut-Hisab-App",
@@ -322826,7 +322826,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1124717400,
    "full_name": "MrSfantaus/HealthConnect-Godot-Android-Plugin",
@@ -323503,7 +323503,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1409860127,
    "full_name": "elaina5201314qaq-max/elaina-travelogue",
@@ -335818,7 +335818,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1312531227,
    "full_name": "Toxiclikith/budgetBuddy-apk",
@@ -335904,7 +335904,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1374467684,
    "full_name": "CodeShowOff/XPENC",
@@ -335956,7 +335956,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 766163158,
    "full_name": "rajjitlai/Budget_Buddy",
@@ -336014,7 +336014,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1182978461,
    "full_name": "giongy/LucaMoneyManager",
@@ -336052,16 +336052,16 @@
    "license": null
   },
   "release": {
-   "id": 422552015,
+   "id": 458608903,
    "tag": "latest",
-   "published_at": "2026-10-24T06:08:16Z",
+   "published_at": "2026-11-25T20:22:37Z",
    "prerelease": true,
    "apk_count": 1
   }
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1262260197,
    "full_name": "Astromeee/pocket-ledger",
@@ -336095,7 +336095,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1182585490,
    "full_name": "itsmariodias/its-a-my-money",
@@ -336188,7 +336188,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1202083489,
    "full_name": "hariharen9/spendwiser-listener",
@@ -336226,7 +336226,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1340688738,
    "full_name": "itsradmanm/VexFin",
@@ -336252,7 +336252,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1227985947,
    "full_name": "KiTiKeT9/coinsift_app2",
@@ -336288,7 +336288,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1302811645,
    "full_name": "aneterw/yfinWatchdroid",
@@ -336321,7 +336321,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1407666920,
    "full_name": "eligiorbautista/pocketvault",
@@ -336373,7 +336373,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1152342335,
    "full_name": "r4khul/thrifty",
@@ -336416,7 +336416,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1316438966,
    "full_name": "7panni/show-me-the-money",
@@ -336538,7 +336538,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1215081475,
    "full_name": "TOUTAKUN04/void_messenger",
@@ -336564,7 +336564,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1403660843,
    "full_name": "varadagrawal21/AVEN",
@@ -336590,7 +336590,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1258541412,
    "full_name": "Awesome-Vaibhav/AV-Calculator",
@@ -336631,7 +336631,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1029942501,
    "full_name": "Jayachandran-J-A/ecrypt-android-app",
@@ -336657,7 +336657,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1327131031,
    "full_name": "SilverCipherr/Bread",
@@ -336696,7 +336696,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 160964037,
    "full_name": "scientificware/FXMessages",
@@ -336732,7 +336732,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1295592142,
    "full_name": "premathunga/CashGuard",
@@ -336770,7 +336770,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1035619623,
    "full_name": "sidward35/simple-stocks-widget",
@@ -336843,7 +336843,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 897807850,
    "full_name": "HackintoshwithUbuntu/FlutterFitness",
@@ -336877,7 +336877,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1162358550,
    "full_name": "marsscumbags/flowe",
@@ -336917,7 +336917,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1085138889,
    "full_name": "calculator-master-pro/Calculator-Master-Pro-App",
@@ -336998,7 +336998,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1411927318,
    "full_name": "chente19892005-boop/fitness-logging-app",
@@ -337024,7 +337024,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1361643026,
    "full_name": "ellokojavi/Tickers",
@@ -337066,7 +337066,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 665255330,
    "full_name": "ARCOOON/UpChat",
@@ -337092,7 +337092,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1302873058,
    "full_name": "Alfonfdez/Finly",
@@ -337120,16 +337120,16 @@
    "license": "MIT"
   },
   "release": {
-   "id": 429558160,
-   "tag": "v2.2.0",
-   "published_at": "2026-10-30T22:47:26Z",
+   "id": 459550553,
+   "tag": "v2.2.1",
+   "published_at": "2026-11-26T14:52:25Z",
    "prerelease": false,
    "apk_count": 2
   }
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1095718308,
    "full_name": "Samanyu-dev/durgapuja",
@@ -337174,7 +337174,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1283263368,
    "full_name": "Xyraveil/SubShare",
@@ -337200,7 +337200,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1297413915,
    "full_name": "RokiFauziErenJaegar/duitku",
@@ -337247,7 +337247,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1326157896,
    "full_name": "Ashutosh9-pan/VitaFit-AI-Fitness-Tracker",
@@ -337289,7 +337289,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1191000950,
    "full_name": "SanujaMenath/MoneyFlow",
@@ -337315,7 +337315,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 583663696,
    "full_name": "NicKoehler/Alla-Romana",
@@ -337384,7 +337384,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 236765834,
    "full_name": "btmyles/RunSmart",
@@ -337410,7 +337410,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1096107692,
    "full_name": "Justtyn/TravelMap",
@@ -337457,7 +337457,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 664299812,
    "full_name": "alkarim99/food-recipe-apps",
@@ -337486,7 +337486,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1408218701,
    "full_name": "jackh0006/X-Messenger",
@@ -337526,7 +337526,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1310921907,
    "full_name": "Joao-Serrao/INVESTigator",
@@ -337573,7 +337573,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1187871900,
    "full_name": "hram/family-messenger",
@@ -337607,7 +337607,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 336098882,
    "full_name": "Bysimeit/BeHide",
@@ -337640,7 +337640,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1296981842,
    "full_name": "Danbro007/fitness-app",
@@ -337666,7 +337666,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1224125323,
    "full_name": "DoubleGremlin181/fast-travel-app",
@@ -337700,7 +337700,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1106038340,
    "full_name": "omgnoe/echochat-anonymous-messenger-app",
@@ -337726,7 +337726,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1125422567,
    "full_name": "arvido234/gym-log",
@@ -337757,7 +337757,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1097451157,
    "full_name": "TheJulianAlva/othliani",
@@ -337796,7 +337796,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 749923448,
    "full_name": "Perk7/Invami",
@@ -337822,7 +337822,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 471913732,
    "full_name": "progneo/UnifyChat",
@@ -337848,7 +337848,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1329987725,
    "full_name": "dxt6/FitLog",
@@ -337874,7 +337874,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1217862237,
    "full_name": "Schatten-Herz/SuicaReader",
@@ -337900,7 +337900,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 353307916,
    "full_name": "tushartripathi/DistanceTracker",
@@ -337932,7 +337932,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 321899106,
    "full_name": "nichyjt/HealthToolbox",
@@ -337958,7 +337958,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 550038170,
    "full_name": "sercan-esen/TravelApp",
@@ -338003,7 +338003,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1356033517,
    "full_name": "NayaGramPlatform/NayaGramAndroid",
@@ -338031,16 +338031,16 @@
    "license": "GPL-2.0"
   },
   "release": {
-   "id": 405385941,
-   "tag": "v1.0.1",
-   "published_at": "2026-10-07T04:44:07Z",
+   "id": 461956030,
+   "tag": "v4.26.90-NG",
+   "published_at": "2026-11-29T00:12:45Z",
    "prerelease": false,
-   "apk_count": 1
+   "apk_count": 2
   }
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 515361093,
    "full_name": "IslombekTurakulov/Travel-And-End",
@@ -338075,7 +338075,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1398373495,
    "full_name": "Ethan-0815/Travel-Map",
@@ -338110,7 +338110,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1323015854,
    "full_name": "HuaWeiQiu/AgentDeck",
@@ -338136,7 +338136,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1308377358,
    "full_name": "Himansho/memory-vault-app",
@@ -338162,7 +338162,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1244466490,
    "full_name": "Elegant-corgi/travel-assistant",
@@ -338188,7 +338188,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1310235562,
    "full_name": "rverma69/meshaid-android",
@@ -338225,7 +338225,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1194902975,
    "full_name": "arashsajjadi/aasm2-secure-messenger",
@@ -338266,7 +338266,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1403866677,
    "full_name": "larrydewey/threnody",
@@ -338292,16 +338292,16 @@
    "license": "Apache-2.0"
   },
   "release": {
-   "id": 454834564,
-   "tag": "v1.5.0",
-   "published_at": "2026-11-22T23:39:40Z",
+   "id": 458889134,
+   "tag": "v1.5.1",
+   "published_at": "2026-11-26T02:54:19Z",
    "prerelease": false,
    "apk_count": 10
   }
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1277746615,
    "full_name": "matviimatinmercon/whaticancook",
@@ -338327,7 +338327,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1358981886,
    "full_name": "h4rl3y-q/PeerDroid",
@@ -338363,7 +338363,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1180937838,
    "full_name": "vainleet/AllInOne",
@@ -338389,7 +338389,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1022929685,
    "full_name": "sergcam/CheckIn24",
@@ -338421,7 +338421,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1358731083,
    "full_name": "realRurichan/two-way-permit-reader",
@@ -338447,7 +338447,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1404490947,
    "full_name": "hannanayaz/AethonFit-Android-App",
@@ -338473,7 +338473,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1361657655,
    "full_name": "ahhajlou/NoSpam",
@@ -338499,7 +338499,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1208632255,
    "full_name": "VenInDays/AppClone",
@@ -338525,7 +338525,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1416923546,
    "full_name": "gecesgb/gym-pusulasi",
@@ -338557,7 +338557,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 668575391,
    "full_name": "RenanMassari/bar-buddy",
@@ -338583,7 +338583,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1325200104,
    "full_name": "rasulmarsovich-lgtm/vanta-mesh-android",
@@ -338609,7 +338609,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1312439449,
    "full_name": "Lovkar-Squid/HushChat",
@@ -338635,7 +338635,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 827567180,
    "full_name": "rn0x/Afitik",
@@ -338675,7 +338675,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1356211397,
    "full_name": "kmakan/vault",
@@ -338727,7 +338727,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1422373565,
    "full_name": "Whospr/Whospair",
@@ -338774,7 +338774,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 642755167,
    "full_name": "Pranjal360Agarwal/RecipeRadar",
@@ -338806,7 +338806,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1284075898,
    "full_name": "Neylivo/neylivo",
@@ -338851,7 +338851,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1419371982,
    "full_name": "kuro-cat/shiori",
@@ -338877,7 +338877,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1426423944,
    "full_name": "RTensorLabs/sanctum",
@@ -338912,7 +338912,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 79648197,
    "full_name": "ashwinpilgaonkar/BusinessStats",
@@ -338943,7 +338943,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1389537940,
    "full_name": "Brajesh3/doot",
@@ -338982,7 +338982,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1335015130,
    "full_name": "spiritofkaiky-cloud/Energy",
@@ -339008,7 +339008,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1404075146,
    "full_name": "longkrichamp-sketch/OrcaPeek",
@@ -339034,7 +339034,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1280308208,
    "full_name": "Amesu-afk/TarnVeil",
@@ -339070,7 +339070,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 138306524,
    "full_name": "partheus/checkm8",
@@ -339096,7 +339096,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1368253218,
    "full_name": "arthas-solutions/The-Steward",
@@ -339130,7 +339130,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 901474704,
    "full_name": "MatthewLi-UW/valise",
@@ -339156,7 +339156,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1042861079,
    "full_name": "PlagueFitnessCanada/PegRun",
@@ -339189,7 +339189,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1411592950,
    "full_name": "atharvakanekar22-dev/Khali-Jagah",
@@ -339215,7 +339215,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1300419008,
    "full_name": "marcmayol/building-my-future",
@@ -339248,7 +339248,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1427492180,
    "full_name": "ClaudioBzrr/open-run",
@@ -339281,7 +339281,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1213656078,
    "full_name": "rudhrancodes-dev/allied-trainer",
@@ -339307,7 +339307,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1252022634,
    "full_name": "GanDaicheng/today-tasks",
@@ -339341,7 +339341,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 761803957,
    "full_name": "dinaraparanid/Star-Wars-Travel",
@@ -339387,7 +339387,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1269715790,
    "full_name": "raymondclowe/cadux",
@@ -339413,7 +339413,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1368616992,
    "full_name": "The-Omni-Stuart/VisaVole",
@@ -339430,11 +339430,11 @@
    "license": "GPL-3.0"
   },
   "release": {
-   "id": 402766582,
-   "tag": "v1.0.0-alpha04",
-   "published_at": "2026-10-04T01:13:31Z",
+   "id": 459471425,
+   "tag": "v1.0.0-alpha05",
+   "published_at": "2026-11-26T13:44:51Z",
    "prerelease": true,
-   "apk_count": 1
+   "apk_count": 2
   }
  },
  {
@@ -339476,7 +339476,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1405821208,
    "full_name": "AntnyGamer/Road-Conquest",
@@ -339506,7 +339506,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1377930196,
    "full_name": "rainuel/FitFully-Workout",
@@ -339532,7 +339532,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1404199083,
    "full_name": "kuro-cat/koma",
@@ -339604,7 +339604,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1299693134,
    "full_name": "54xkeee/fittrack",
@@ -339638,7 +339638,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1208725603,
    "full_name": "DazedDingo/groceries-app",
@@ -339711,7 +339711,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1276883342,
    "full_name": "jumppppp/KeepUP",
@@ -339971,7 +339971,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1294916508,
    "full_name": "vitthal-hash/WayWise",
@@ -340058,7 +340058,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 611104274,
    "full_name": "MQuitr/electrocook",
@@ -340096,7 +340096,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1359732678,
    "full_name": "Ruwantha-OFFICIAL/food-say",
@@ -340128,7 +340128,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 819223627,
    "full_name": "CrayFish0/cookbook",
@@ -340160,7 +340160,7 @@
  },
  {
   "schema": 1,
-  "last_verified": "2026-11-25",
+  "last_verified": "2026-11-29",
   "repo": {
    "id": 1104049150,
    "full_name": "Khaledblel/intelli-cuisine",
@@ -354638,6 +354638,2389 @@
  },
  {
   "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1457056508,
+   "full_name": "Jhtin/Casha",
+   "owner": "Jhtin",
+   "avatar_url": "https://avatars.githubusercontent.com/u/175086285?v=4",
+   "description": "Native Android personal finance app with payday planning, loan tracking, payment calendar, receipt review, and the Petot assistant. Kotlin · Jetpack Compose · Firebase.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "budgeting",
+    "firebase",
+    "gemini",
+    "jetpack-compose",
+    "kotlin",
+    "personal-finance",
+    "portfolio-project"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-13T20:41:00Z",
+   "created_at": "2026-11-13T20:15:06Z",
+   "license": null
+  },
+  "release": {
+   "id": 444731562,
+   "tag": "v2.12.1-beta.1",
+   "published_at": "2026-11-13T21:05:44Z",
+   "prerelease": true,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1450080384,
+   "full_name": "Vnagajagadeesh/fitness-1.0",
+   "owner": "Vnagajagadeesh",
+   "avatar_url": "https://avatars.githubusercontent.com/u/306987762?v=4",
+   "description": "FITNESS 1.0 — THE BEGINNING: Production-grade native Android personal fitness, health-habit, productivity and self-discipline tracking operating system built with Kotlin, Jetpack Compose, Material 3, Room SQLite, and Android Health Connect.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T14:24:31Z",
+   "created_at": "2026-11-08T07:48:10Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 443001879,
+   "tag": "v1.2.0",
+   "published_at": "2026-11-12T13:43:17Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1376115456,
+   "full_name": "Skerpsh/Ostrich_Messenger",
+   "owner": "Skerpsh",
+   "avatar_url": "https://avatars.githubusercontent.com/u/153687516?v=4",
+   "description": "Private end-to-end encrypted messenger for the web, iOS, Android and the terminal",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "bubbletea",
+    "chat",
+    "e2ee",
+    "end-to-end-encryption",
+    "expo",
+    "fastify",
+    "golang",
+    "messenger",
+    "postrgresql",
+    "privacy",
+    "pwa",
+    "react-native",
+    "self-hosted",
+    "tui"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-04T21:29:38Z",
+   "created_at": "2026-09-18T16:10:10Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 450392917,
+   "tag": "v1.5.23",
+   "published_at": "2026-11-18T18:29:35Z",
+   "prerelease": false,
+   "apk_count": 20
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1442600767,
+   "full_name": "ZiChen-hub/fitness-plan",
+   "owner": "ZiChen-hub",
+   "avatar_url": "https://avatars.githubusercontent.com/u/219225624?v=4",
+   "description": "MyGymPlane · 个人健身增肌计划（原生 Android App + 网页版源码）",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-06T15:38:45Z",
+   "created_at": "2026-11-02T06:37:40Z",
+   "license": null
+  },
+  "release": {
+   "id": 431140900,
+   "tag": "v6.2.2",
+   "published_at": "2026-11-02T06:40:36Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1424167699,
+   "full_name": "Praneetx/motionfit-android",
+   "owner": "Praneetx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/271905096?v=4",
+   "description": "Motionfit — offline-first Android fitness tracker for daily steps, workouts and goals (Java, Kotlin, XML, SQLite).",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-22T16:45:47Z",
+   "created_at": "2026-10-18T08:44:57Z",
+   "license": null
+  },
+  "release": {
+   "id": 441679249,
+   "tag": "v2.0.0",
+   "published_at": "2026-11-11T12:42:43Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1452761937,
+   "full_name": "jijiayi0626/travelog-multiplatform",
+   "owner": "jijiayi0626",
+   "avatar_url": "https://avatars.githubusercontent.com/u/177527231?v=4",
+   "description": "旅记 · Web / Android / iOS 多端旅行记录应用（React + Vite + Capacitor）",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "capacitor",
+    "ios",
+    "pwa",
+    "react",
+    "travel-journal",
+    "typescript"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-12T08:19:50Z",
+   "created_at": "2026-11-10T14:20:21Z",
+   "license": null
+  },
+  "release": {
+   "id": 461402277,
+   "tag": "v0.0.2.2",
+   "published_at": "2026-11-28T08:11:09Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1469444871,
+   "full_name": "xFlocon/ai-fitness",
+   "owner": "xFlocon",
+   "avatar_url": "https://avatars.githubusercontent.com/u/95518487?v=4",
+   "description": "Aplicativo Android em Flutter para alimentação, treinos por dia, evolução corporal e IA opcional. Em português brasileiro, com dados locais.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-24T13:37:44Z",
+   "created_at": "2026-11-23T23:59:05Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 458959646,
+   "tag": "v1.6.8",
+   "published_at": "2026-11-26T04:37:07Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1454498237,
+   "full_name": "madhav-manchanda/udhaM",
+   "owner": "madhav-manchanda",
+   "avatar_url": "https://avatars.githubusercontent.com/u/223466028?v=4",
+   "description": "UdhaM is a local-first shared expense ledger for trips, homes, couples and small teams.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "android-app",
+    "android-application",
+    "finance",
+    "finance-tracker",
+    "kotlin",
+    "kotlin-android",
+    "sms"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-24T18:47:04Z",
+   "created_at": "2026-11-11T21:05:53Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 443377836,
+   "tag": "v1.0",
+   "published_at": "2026-11-12T18:56:03Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1398039254,
+   "full_name": "Rebira678/Ledger",
+   "owner": "Rebira678",
+   "avatar_url": "https://avatars.githubusercontent.com/u/196010472?v=4",
+   "description": "SMS-native personal finance agent. Automatically captures bank & mobile-money SMS on Android, parses transactions, resolves ambiguities via LLM, and generates weekly spending reports.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-06T20:08:34Z",
+   "created_at": "2026-09-30T13:24:53Z",
+   "license": null
+  },
+  "release": {
+   "id": 403114256,
+   "tag": "v1.0.0",
+   "published_at": "2026-10-04T16:53:01Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1460923467,
+   "full_name": "merlinlcb/FossFitness",
+   "owner": "merlinlcb",
+   "avatar_url": "https://avatars.githubusercontent.com/u/5841146?v=4",
+   "description": "Free and open-source fitness tracker for Android: food, water, workouts, fasting and weight, with quests and medals. No Google services.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "calorie-counter",
+    "expo",
+    "fdroid",
+    "fitness",
+    "foss",
+    "health",
+    "nutrition",
+    "privacy",
+    "react-native"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-27T03:51:39Z",
+   "created_at": "2026-11-17T04:46:12Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 459835383,
+   "tag": "v2.2.4",
+   "published_at": "2026-11-26T19:41:27Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1466186687,
+   "full_name": "Digvijay05/manual-expense-tracker",
+   "owner": "Digvijay05",
+   "avatar_url": "https://avatars.githubusercontent.com/u/72406059?v=4",
+   "description": "Offline Android app for tracking expenses, income and admissions in rupees. No server, no account. Download the APK from Releases.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "android-app",
+    "apk",
+    "expense-tracker",
+    "finance",
+    "income-tracker",
+    "jetpack-compose",
+    "kotlin",
+    "offline-first"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-21T06:21:10Z",
+   "created_at": "2026-11-21T04:46:17Z",
+   "license": null
+  },
+  "release": {
+   "id": 453508598,
+   "tag": "v1.0.18",
+   "published_at": "2026-11-21T07:06:15Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1463293445,
+   "full_name": "lickzyv/FinCalc",
+   "owner": "lickzyv",
+   "avatar_url": "https://avatars.githubusercontent.com/u/95134436?v=4",
+   "description": "A lightweight, pixel-inspired Android financial calculator built with Kotlin and Jetpack Compose. Calculate interest, EMIs, taxes, discounts, percentages, and live currency conversions in one playful, easy-to-use app.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "app",
+    "finance",
+    "finance-app",
+    "frankfurter-api",
+    "kotlin",
+    "kotlin-android",
+    "mit-license"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-18T20:29:27Z",
+   "created_at": "2026-11-18T20:18:12Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 451258740,
+   "tag": "v1.0.0",
+   "published_at": "2026-11-19T11:35:54Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1357638662,
+   "full_name": "schultz911/savior",
+   "owner": "schultz911",
+   "avatar_url": "https://avatars.githubusercontent.com/u/100528931?v=4",
+   "description": "Savio₹ is an offline-first, high-performance personal finance tracking and savings acceleration application built natively for Android using modern Jetpack Compose and Material 3.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-10-26T02:37:31Z",
+   "created_at": "2026-09-04T22:22:58Z",
+   "license": null
+  },
+  "release": {
+   "id": 423803948,
+   "tag": "v2.5",
+   "published_at": "2026-10-26T02:29:54Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1399271923,
+   "full_name": "tolgacodes-dev/ajandam",
+   "owner": "tolgacodes-dev",
+   "avatar_url": "https://avatars.githubusercontent.com/u/35390723?v=4",
+   "description": "Ajandam: kişisel finans, ajanda ve notlar tek uygulamada. Free personal finance, calendar and notes app for Mac, Windows, iPhone, iPad and Android, made for Türkiye.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "budgeting",
+    "calendar",
+    "expense-tracker",
+    "ios",
+    "macos",
+    "notes",
+    "personal-finance",
+    "turkish",
+    "windows"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-23T19:52:30Z",
+   "created_at": "2026-10-01T06:10:02Z",
+   "license": "Other"
+  },
+  "release": {
+   "id": 454081374,
+   "tag": "v5.0.0",
+   "published_at": "2026-11-22T00:19:35Z",
+   "prerelease": false,
+   "apk_count": 11
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1469294658,
+   "full_name": "BrickyStudios/tape",
+   "owner": "BrickyStudios",
+   "avatar_url": "https://avatars.githubusercontent.com/u/125573700?v=4",
+   "description": "Breaking market news for your watchlist on Android: push when a headline names your stock, plus a live market wire. No ads, no account, no server.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "finance",
+    "jetpack-compose",
+    "kotlin",
+    "news",
+    "open-source",
+    "rss",
+    "stock-market",
+    "stocks"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-23T21:35:01Z",
+   "created_at": "2026-11-23T20:51:02Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 458534531,
+   "tag": "v0.9.0",
+   "published_at": "2026-11-25T19:08:16Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1469215916,
+   "full_name": "setfators/arc-messenger",
+   "owner": "setfators",
+   "avatar_url": "https://avatars.githubusercontent.com/u/352079809?v=4",
+   "description": "Arc — мессенджер для своих: каналы, личные сообщения, друзья, голос и демонстрация экрана. Cloudflare Worker + Durable Object, PWA, десктоп на Electron, Android-приложение.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "capacitor",
+    "chat",
+    "cloudflare-workers",
+    "durable-objects",
+    "electron",
+    "messenger",
+    "pwa",
+    "russian",
+    "webrtc"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-23T20:39:36Z",
+   "created_at": "2026-11-23T19:28:50Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 458203391,
+   "tag": "v1.13.0",
+   "published_at": "2026-11-25T14:09:08Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1428661120,
+   "full_name": "Aayush049/recipick",
+   "owner": "Aayush049",
+   "avatar_url": "https://avatars.githubusercontent.com/u/192721431?v=4",
+   "description": "A recipe discovery Android app built with Kotlin.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-27T15:43:29Z",
+   "created_at": "2026-10-21T16:41:56Z",
+   "license": null
+  },
+  "release": {
+   "id": 425312429,
+   "tag": "v3.0",
+   "published_at": "2026-10-27T10:35:31Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1426709602,
+   "full_name": "dapxzhosting/DafMoney",
+   "owner": "dapxzhosting",
+   "avatar_url": "https://avatars.githubusercontent.com/u/190814512?v=4",
+   "description": "DafMoney is an open-source personal finance tracker for Android built with Flutter. Manage income, expenses, budgets, debts, receivables, savings goals, and recurring transactions in one app. Made in Indonesia.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "budget-tracker",
+    "expense-tracker",
+    "finance-tracker",
+    "firebase",
+    "flutter",
+    "indonesia",
+    "material3",
+    "money-manager",
+    "open-source",
+    "personal-finance",
+    "riverpod"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-22T07:46:07Z",
+   "created_at": "2026-10-20T08:18:15Z",
+   "license": null
+  },
+  "release": {
+   "id": 461553670,
+   "tag": "1.2.0",
+   "published_at": "2026-11-28T12:46:47Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1433375388,
+   "full_name": "Asherdeng138/route-mileage",
+   "owner": "Asherdeng138",
+   "avatar_url": "https://avatars.githubusercontent.com/u/115482978?v=4",
+   "description": "Android mileage recording & monthly business-travel claim app (Expo / React Native)",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-10-26T23:28:34Z",
+   "created_at": "2026-10-25T16:02:12Z",
+   "license": null
+  },
+  "release": {
+   "id": 424866362,
+   "tag": "v1.7.2",
+   "published_at": "2026-10-26T23:12:05Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1136004628,
+   "full_name": "komiljonmaksudov/wimg",
+   "owner": "komiljonmaksudov",
+   "avatar_url": "https://avatars.githubusercontent.com/u/55314576?v=4",
+   "description": "Local-first personal finance for iOS and Android. One Zig library with SQLite does the work; the apps are thin shells. Direct bank access via FinTS, end-to-end encrypted sync.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "e2e-encryption",
+    "fints",
+    "ios",
+    "jetpack-compose",
+    "local-first",
+    "mcp",
+    "personal-finance",
+    "privacy",
+    "sqlite",
+    "swiftui",
+    "zig"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-16T16:54:15Z",
+   "created_at": "2026-01-16T22:53:59Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 456781780,
+   "tag": "v1.0.2",
+   "published_at": "2026-11-24T13:10:40Z",
+   "prerelease": false,
+   "apk_count": 3
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1241633999,
+   "full_name": "rhmatzeka/MarketEdge",
+   "owner": "rhmatzeka",
+   "avatar_url": "https://avatars.githubusercontent.com/u/155574253?v=4",
+   "description": "Android market and news app like Investing.com: live crypto, forex and gold prices, charts, news, watchlist and WarrenAI chat assistant. Kotlin.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "ai-assistant",
+    "android",
+    "coingecko",
+    "crypto",
+    "finance",
+    "forex",
+    "groq",
+    "investing",
+    "kotlin",
+    "market-data",
+    "news-app",
+    "stock-market",
+    "watchlist"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-01T07:02:59Z",
+   "created_at": "2026-05-17T16:22:21Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 430329336,
+   "tag": "apk-terbaru",
+   "published_at": "2026-11-01T03:00:53Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1362720499,
+   "full_name": "william-aqn/family-messenger-e2e",
+   "owner": "william-aqn",
+   "avatar_url": "https://avatars.githubusercontent.com/u/327121?v=4",
+   "description": "Family Messanger E2E",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "e2e-encryption",
+    "flutter",
+    "messenger",
+    "web",
+    "windows"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-10-25T12:57:14Z",
+   "created_at": "2026-09-09T13:29:56Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 387695906,
+   "tag": "v0.2.6",
+   "published_at": "2026-09-12T20:32:37Z",
+   "prerelease": false,
+   "apk_count": 8
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1399783338,
+   "full_name": "Ventaxis/HexShard-messenger",
+   "owner": "Ventaxis",
+   "avatar_url": "https://avatars.githubusercontent.com/u/281049517?v=4",
+   "description": "Privacy-first Android messenger. E2EE with hardware Keystore, SQLCipher, anonymous +999 virtual numbers, Supabase backend, zero Google services. The messenger that knows nothing about you.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "chat",
+    "deno",
+    "e2ee",
+    "edge-functions",
+    "encryption",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "messenger",
+    "privacy",
+    "privacy-first",
+    "secure-messaging",
+    "sqlcipher",
+    "supabase"
+   ],
+   "archived": false,
+   "default_branch": "main-fixed",
+   "updated_at": "2026-11-12T08:52:05Z",
+   "created_at": "2026-10-01T10:55:21Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 447455031,
+   "tag": "v1.16.5",
+   "published_at": "2026-11-16T18:54:38Z",
+   "prerelease": false,
+   "apk_count": 3
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1466185721,
+   "full_name": "mobileid46-art/khatamitra-updates",
+   "owner": "mobileid46-art",
+   "avatar_url": "https://avatars.githubusercontent.com/u/251105176?v=4",
+   "description": "KhataMitra - udhaar khata app ke official APK updates.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "android-app",
+    "android-application",
+    "android-package",
+    "androidstudio",
+    "bookkeeping",
+    "debeit",
+    "finance",
+    "khatabook",
+    "ledger",
+    "udhar-book"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-22T06:29:07Z",
+   "created_at": "2026-11-21T04:44:43Z",
+   "license": null
+  },
+  "release": {
+   "id": 453468996,
+   "tag": "v1.2.8",
+   "published_at": "2026-11-21T05:41:55Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1185193344,
+   "full_name": "Aymeric-Dcn/JapanExpenseTracker-Android",
+   "owner": "Aymeric-Dcn",
+   "avatar_url": "https://avatars.githubusercontent.com/u/246359017?v=4",
+   "description": "Android app (Kotlin, Jetpack Compose, Room, MVVM) to track expenses in Japan: cash vs card, remaining cash after withdrawals, filters, statistics with charts, yen/euro toggle, dark mode.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "expense-tracker",
+    "japan",
+    "jetpack-compose",
+    "kotlin",
+    "mvvm",
+    "personal-finance",
+    "room",
+    "travel"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-26T22:04:22Z",
+   "created_at": "2026-03-18T10:32:16Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 459996045,
+   "tag": "v2.0.0",
+   "published_at": "2026-11-26T23:28:28Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1441792915,
+   "full_name": "a3wanth/Expenso",
+   "owner": "a3wanth",
+   "avatar_url": "https://avatars.githubusercontent.com/u/88155283?v=4",
+   "description": "A local-first personal expense tracker for Android built with Kotlin and Jetpack Compose. Track expenses, budgets, bills and loans — everything stored on your device, no account and no cloud.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "android-application",
+    "budget-manager",
+    "budget-tracker",
+    "expense-manager",
+    "expense-tracker",
+    "expense-tracking",
+    "expenses",
+    "finance",
+    "finance-app",
+    "finance-management",
+    "finance-tracker",
+    "offline-app",
+    "offline-first"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-03T07:43:43Z",
+   "created_at": "2026-11-01T12:24:51Z",
+   "license": null
+  },
+  "release": {
+   "id": 431642154,
+   "tag": "v1.0.9",
+   "published_at": "2026-11-02T15:40:12Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1447545200,
+   "full_name": "mobideck-web/ipmsg-android",
+   "owner": "mobideck-web",
+   "avatar_url": "https://avatars.githubusercontent.com/u/346597867?v=4",
+   "description": "Unofficial Android companion for Windows IP Messenger: local-network messages, files and owner-controlled HTTPS camera. Android 10+. Beta.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-14T18:40:40Z",
+   "created_at": "2026-11-05T21:43:07Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 435782608,
+   "tag": "v0.7.3-rc.1",
+   "published_at": "2026-11-05T21:49:02Z",
+   "prerelease": true,
+   "apk_count": 8
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1455363806,
+   "full_name": "abdo13579/himma-android-native",
+   "owner": "abdo13579",
+   "avatar_url": "https://avatars.githubusercontent.com/u/172267067?v=4",
+   "description": "🏋️‍♂️ هِمّة (Himma) — 100% Offline, Free & Open-Source (FOSS) native Android workout logger & progressive overload companion built with Jetpack Compose & Material 3.",
+   "stars": 1,
+   "forks": 1,
+   "topics": [
+    "android",
+    "arabic",
+    "fitness",
+    "foss",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "offline-first",
+    "workout-tracker"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-26T17:20:59Z",
+   "created_at": "2026-11-12T13:48:46Z",
+   "license": "Other"
+  },
+  "release": {
+   "id": 460095762,
+   "tag": "v1.4.1",
+   "published_at": "2026-11-27T02:30:08Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1465578589,
+   "full_name": "ibt-si/mibt",
+   "owner": "ibt-si",
+   "avatar_url": "https://avatars.githubusercontent.com/u/339057503?v=4",
+   "description": "An Android app that accompanies Vadim N. Cherashev’s book \"The Physics of Money according to IBT\". It is a digital version of the book’s \"Flight log\"",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "android-app",
+    "android-application",
+    "budgeting",
+    "budgeting-app",
+    "finance",
+    "financial-literacy",
+    "ibt",
+    "jetpack-compose",
+    "journaling",
+    "kotlin",
+    "kotlin-android",
+    "offline-first",
+    "privacy",
+    "russian",
+    "self-improvement"
+   ],
+   "archived": false,
+   "default_branch": "master",
+   "updated_at": "2026-11-22T17:14:11Z",
+   "created_at": "2026-11-20T15:16:36Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 460532326,
+   "tag": "v1.2.2-6",
+   "published_at": "2026-11-27T11:44:54Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1438546895,
+   "full_name": "harshit-nimje/Ghar",
+   "owner": "harshit-nimje",
+   "avatar_url": "https://avatars.githubusercontent.com/u/233071755?v=4",
+   "description": "Native Android household finance app built with Kotlin & Jetpack Compose that gives digital UPI money back its physical weight—featuring 5 illustrated rooms, tactile Batua & Gullak savings, on-device UPI SMS auto-capture, and warm guidance ",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "budget",
+    "budget-app",
+    "budget-manager",
+    "budget-tracker",
+    "budgeting",
+    "finance",
+    "finance-tracker",
+    "fintech",
+    "home-assistant",
+    "kotlin",
+    "material-design",
+    "material3",
+    "personal-finance",
+    "upi"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-10-31T04:28:30Z",
+   "created_at": "2026-10-29T14:39:35Z",
+   "license": null
+  },
+  "release": {
+   "id": 428687508,
+   "tag": "v1.0.0",
+   "published_at": "2026-10-30T05:36:05Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1444882587,
+   "full_name": "Sji228/GymPad",
+   "owner": "Sji228",
+   "avatar_url": "https://avatars.githubusercontent.com/u/167705602?v=4",
+   "description": "Gym log and food diary for Android. Works offline, English and Polish.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "calorie-counter",
+    "compose-multiplatform",
+    "fitness",
+    "kotlin"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-07T19:50:19Z",
+   "created_at": "2026-11-03T22:06:44Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 437789253,
+   "tag": "v1.4.0",
+   "published_at": "2026-11-07T19:22:03Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1399104754,
+   "full_name": "camilopaezz/moonmode",
+   "owner": "camilopaezz",
+   "avatar_url": "https://avatars.githubusercontent.com/u/72055833?v=4",
+   "description": "Android ANC mode control for SPACE TRAVEL 2 earbuds over GAIA BLE",
+   "stars": 1,
+   "forks": 1,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-26T03:33:25Z",
+   "created_at": "2026-10-01T04:35:34Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 458927894,
+   "tag": "v1.0.0-alpha",
+   "published_at": "2026-11-26T03:49:43Z",
+   "prerelease": true,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1439566652,
+   "full_name": "smyrna-pergamum/kilit-messenger",
+   "owner": "smyrna-pergamum",
+   "avatar_url": "https://avatars.githubusercontent.com/u/112180286?v=4",
+   "description": "Post-quantum, serverless messenger and encrypted file vault over Tor (alpha, unaudited). GPL-3.0 .",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "dart",
+    "e2ee",
+    "encrypted-messenger",
+    "encrypted-vault",
+    "end-to-end-encryption",
+    "flutter",
+    "messenger",
+    "nostr",
+    "post-quantum-cryptography",
+    "privacy",
+    "serverless",
+    "signal-protocol",
+    "tor",
+    "windows"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-11T18:08:02Z",
+   "created_at": "2026-10-30T10:13:22Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 441988878,
+   "tag": "v0.1.10-alpha",
+   "published_at": "2026-11-11T17:19:54Z",
+   "prerelease": true,
+   "apk_count": 4
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1468278069,
+   "full_name": "hernique33comiitei/saldo",
+   "owner": "hernique33comiitei",
+   "avatar_url": "https://avatars.githubusercontent.com/u/107776288?v=4",
+   "description": "Suas finanças dos bancos brasileiros num só lugar, pelo Open Finance (Meu Pluggy): saldos, cartões e faturas, investimentos e extrato, com gráficos. App para Android e Linux (KDE, com widget do Plasma), sem servidor: os dados ficam no seu a",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "brazil",
+    "cpp",
+    "financas-pessoais",
+    "kde",
+    "kde-frameworks",
+    "kde-plasma",
+    "kirigami",
+    "linux",
+    "meu-pluggy",
+    "open-banking",
+    "open-finance",
+    "open-finance-brasil",
+    "personal-finance",
+    "plasma-widget",
+    "plasmoid",
+    "pluggy",
+    "qml",
+    "qt6"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-26T14:24:01Z",
+   "created_at": "2026-11-23T04:20:00Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 461741765,
+   "tag": "v0.1.1",
+   "published_at": "2026-11-28T17:45:44Z",
+   "prerelease": false,
+   "apk_count": 9
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1472362329,
+   "full_name": "ostapyrih/kestrel",
+   "owner": "ostapyrih",
+   "avatar_url": "https://avatars.githubusercontent.com/u/6563435?v=4",
+   "description": "Kestrel - Reticulum/LXMF messenger for Android & iOS with a MeshChatX bridge",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android-app",
+    "flutter",
+    "ios-app",
+    "lora",
+    "lxmf",
+    "mesh",
+    "meshchat",
+    "reticulum"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T15:00:04Z",
+   "created_at": "2026-11-25T21:33:37Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 461972803,
+   "tag": "app-v0.15.0",
+   "published_at": "2026-11-29T00:48:14Z",
+   "prerelease": false,
+   "apk_count": 12
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1375864614,
+   "full_name": "IM-IMPO/Secure-Vault",
+   "owner": "IM-IMPO",
+   "avatar_url": "https://avatars.githubusercontent.com/u/99373155?v=4",
+   "description": "SecureVault is a cross-platform personal security and productivity app for Windows and Android. Built with React, Electron, Capacitor, and Firebase, it securely manages passwords, notes, finances, budgets, goals, reminders, contacts, and pe",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "2fa",
+    "finance",
+    "offline",
+    "password",
+    "password-generator",
+    "password-manager",
+    "password-safety",
+    "privacy",
+    "secure",
+    "secure-notes",
+    "security",
+    "vault",
+    "visionboard"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-08T22:25:30Z",
+   "created_at": "2026-09-18T12:50:59Z",
+   "license": null
+  },
+  "release": {
+   "id": 438542425,
+   "tag": "V2.0.1.apk",
+   "published_at": "2026-11-08T21:44:26Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1475247145,
+   "full_name": "NotSubhan77/SpentTrace",
+   "owner": "NotSubhan77",
+   "avatar_url": "https://avatars.githubusercontent.com/u/127846259?v=4",
+   "description": "SpendTrace is a fast, privacy-first personal and business finance suite built from a single shared Next.js 15 + React 19 + Tailwind CSS v4 codebase powering both Windows Desktop (Electron 35 + built-in node:sqlite) and Android Mobile (Capac",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "ai",
+    "capacitor",
+    "css",
+    "electron",
+    "expense-tracker",
+    "gemini-api",
+    "html",
+    "html5",
+    "nextjs",
+    "reactjs",
+    "tailwindcss"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T18:18:48Z",
+   "created_at": "2026-11-28T05:45:51Z",
+   "license": null
+  },
+  "release": {
+   "id": 461762791,
+   "tag": "v0.00.21",
+   "published_at": "2026-11-28T18:19:39Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1472574332,
+   "full_name": "zhao2365177340-cloud/suiyu-ledger",
+   "owner": "zhao2365177340-cloud",
+   "avatar_url": "https://avatars.githubusercontent.com/u/341062563?v=4",
+   "description": "岁余 Suiyu · 本地优先、无广告的 Android 家庭财务账本：截图 OCR 导入、家庭分账、自动月报、六维财务体检、个税测算。Offline-first family finance app built with Kotlin & Jetpack Compose.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "bookkeeping",
+    "chinese-app",
+    "financial-health",
+    "household-finance",
+    "jetpack-compose",
+    "kotlin",
+    "local-first",
+    "material3",
+    "ml-kit",
+    "ocr",
+    "offline-first",
+    "personal-finance",
+    "tax-calculator"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-26T14:24:35Z",
+   "created_at": "2026-11-26T02:30:51Z",
+   "license": "Other"
+  },
+  "release": {
+   "id": 458875292,
+   "tag": "v1.2.1",
+   "published_at": "2026-11-26T02:32:27Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1356936921,
+   "full_name": "sergeiboroday7-stack/Fenyvo",
+   "owner": "sergeiboroday7-stack",
+   "avatar_url": "https://avatars.githubusercontent.com/u/285310456?v=4",
+   "description": "Fenyvo messenger for Android and Windows: chats, calls, privacy and 13 languages.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-11T11:01:12Z",
+   "created_at": "2026-09-04T09:13:42Z",
+   "license": null
+  },
+  "release": {
+   "id": 409643626,
+   "tag": "v1.8.0+4234",
+   "published_at": "2026-10-11T14:13:27Z",
+   "prerelease": false,
+   "apk_count": 4
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1426892961,
+   "full_name": "Victorious93/victormango",
+   "owner": "Victorious93",
+   "avatar_url": "https://avatars.githubusercontent.com/u/150788920?v=4",
+   "description": "VictorMango – Android companion for GL.iNet Mango (GL-MT300N-V2) & OpenWrt travel routers",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-14T19:45:08Z",
+   "created_at": "2026-10-20T10:55:07Z",
+   "license": null
+  },
+  "release": {
+   "id": 429686618,
+   "tag": "v0.1.0-debug",
+   "published_at": "2026-10-31T03:07:01Z",
+   "prerelease": true,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1451862893,
+   "full_name": "amytracy/svyaz",
+   "owner": "amytracy",
+   "avatar_url": "https://avatars.githubusercontent.com/u/344504267?v=4",
+   "description": "Android-клиент P2P-мессенджера p2p-messenger-over-http: Kotlin/Compose + Go/libp2p",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-10T09:37:41Z",
+   "created_at": "2026-11-09T20:46:39Z",
+   "license": null
+  },
+  "release": {
+   "id": 439626725,
+   "tag": "v0.1",
+   "published_at": "2026-11-09T20:49:04Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1441197042,
+   "full_name": "katakuna526-gif/calorie-tracker",
+   "owner": "katakuna526-gif",
+   "avatar_url": "https://avatars.githubusercontent.com/u/326417279?v=4",
+   "description": "A simple private calorie and fitness tracker for Android, built with Python and Flet",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-11T19:13:05Z",
+   "created_at": "2026-10-31T19:40:01Z",
+   "license": null
+  },
+  "release": {
+   "id": 430151941,
+   "tag": "v0.33.0",
+   "published_at": "2026-10-31T20:15:39Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1434257530,
+   "full_name": "itspabel/Pockeva",
+   "owner": "itspabel",
+   "avatar_url": "https://avatars.githubusercontent.com/u/185166927?v=4",
+   "description": "Pockeva helps you organize your everyday finances in one place. Track income and expenses, manage wallets, maintain shopping lists, review financial reports, and record money borrowed or lent.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "android-app",
+    "android-application",
+    "android-package",
+    "expense",
+    "expense-management",
+    "expense-manager",
+    "expense-tracker",
+    "expense-tracker-app",
+    "expense-tracking",
+    "expenses",
+    "expenses-manager",
+    "finance",
+    "finance-management",
+    "income",
+    "income-tracker",
+    "offline",
+    "offline-app",
+    "productivity",
+    "productivity-tools"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-26T11:46:47Z",
+   "created_at": "2026-10-26T10:57:24Z",
+   "license": null
+  },
+  "release": {
+   "id": 460439776,
+   "tag": "v1.1.1",
+   "published_at": "2026-11-27T10:17:42Z",
+   "prerelease": false,
+   "apk_count": 3
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1424235880,
+   "full_name": "XTeRMOFTHEM/ravi",
+   "owner": "XTeRMOFTHEM",
+   "avatar_url": "https://avatars.githubusercontent.com/u/291082116?v=4",
+   "description": "RAVI - Connect, Chat, Play. A fast, smooth cross-platform messenger built with Flutter.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "chat",
+    "dart",
+    "flutter",
+    "messenger",
+    "persian",
+    "realtime",
+    "socket-io"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-08T12:32:47Z",
+   "created_at": "2026-10-18T10:09:20Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 446000746,
+   "tag": "v1.5.2-preview",
+   "published_at": "2026-11-15T11:16:30Z",
+   "prerelease": true,
+   "apk_count": 3
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1445268661,
+   "full_name": "GigaShalgham/Turnypt",
+   "owner": "GigaShalgham",
+   "avatar_url": "https://avatars.githubusercontent.com/u/320121591?v=4",
+   "description": "Turnypt (formerly CipherKey) — a local-first, permission-free encryption companion for any Android messenger. Turnip + encrypt.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "aes-gcm",
+    "android",
+    "android-app",
+    "argon2",
+    "cryptography",
+    "e2ee",
+    "encryption",
+    "jetpack-compose",
+    "kotlin",
+    "messaging",
+    "offline-first",
+    "privacy"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-16T15:02:01Z",
+   "created_at": "2026-11-04T06:50:08Z",
+   "license": "Apache-2.0"
+  },
+  "release": {
+   "id": 454756158,
+   "tag": "v1.6.0-beta.8",
+   "published_at": "2026-11-22T21:16:13Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1451465476,
+   "full_name": "Zlo1Desu/chrono-chess-5d",
+   "owner": "Zlo1Desu",
+   "avatar_url": "https://avatars.githubusercontent.com/u/117923947?v=4",
+   "description": "Chrono Chess 5D — 5D Chess with Multiverse Time Travel on Godot 4 for Android & PC",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-10T10:35:53Z",
+   "created_at": "2026-11-09T14:23:27Z",
+   "license": "Other"
+  },
+  "release": {
+   "id": 443829851,
+   "tag": "v1.9",
+   "published_at": "2026-11-13T04:53:37Z",
+   "prerelease": false,
+   "apk_count": 3
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1425384381,
+   "full_name": "jojn010/DishRoulette",
+   "owner": "jojn010",
+   "avatar_url": "https://avatars.githubusercontent.com/u/221348557?v=4",
+   "description": "DishRoulette Android app with interactive ingredient loading and Gemini recipe suggestions",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-16T11:04:15Z",
+   "created_at": "2026-10-19T09:26:02Z",
+   "license": null
+  },
+  "release": {
+   "id": 446915664,
+   "tag": "v1.9.0",
+   "published_at": "2026-11-16T10:54:52Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1144501969,
+   "full_name": "tijulkabir/echo",
+   "owner": "tijulkabir",
+   "avatar_url": "https://avatars.githubusercontent.com/u/173712073?v=4",
+   "description": "Off-grid BLE mesh messenger for Android · 1st in Engineering Score, 4th Overall at July National Hackathon 2026",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-12T20:17:40Z",
+   "created_at": "2026-01-28T18:41:52Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 325184872,
+   "tag": "offline_communication",
+   "published_at": "2026-05-19T17:14:51Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1473965687,
+   "full_name": "rudraprajapati0210/LanChatShare",
+   "owner": "rudraprajapati0210",
+   "avatar_url": "https://avatars.githubusercontent.com/u/194525937?v=4",
+   "description": "Offline Android messenger for local chat and resumable file sharing over Wi-Fi or hotspot, with Bluetooth pairing.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "bluetooth",
+    "chat",
+    "file-sharing",
+    "jetpack-compose",
+    "kotlin",
+    "ktor",
+    "lan",
+    "material-3",
+    "offline"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-27T04:23:48Z",
+   "created_at": "2026-11-27T04:17:48Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 460162313,
+   "tag": "v0.1.0",
+   "published_at": "2026-11-27T04:20:11Z",
+   "prerelease": true,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1449988945,
+   "full_name": "Abid109/Dopamine",
+   "owner": "Abid109",
+   "avatar_url": "https://avatars.githubusercontent.com/u/144422825?v=4",
+   "description": "Privacy-first calisthenics tracker. Log workouts, plan your week, use rest timers and track runs. Works offline, with optional sync. Android app, installable web app (PWA), and Windows, macOS and Linux desktop app.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "fitness",
+    "fitness-app",
+    "fitness-goals",
+    "fitness-tracker"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-14T07:54:26Z",
+   "created_at": "2026-11-08T05:03:58Z",
+   "license": "AGPL-3.0"
+  },
+  "release": {
+   "id": 445559810,
+   "tag": "v1.9.37",
+   "published_at": "2026-11-14T20:10:02Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1466390132,
+   "full_name": "338871/lianji",
+   "owner": "338871",
+   "avatar_url": "https://avatars.githubusercontent.com/u/135247450?v=4",
+   "description": "训练记录：本地优先的 Android 训练日历与训练记录工具",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "calendar",
+    "fitness",
+    "pwa",
+    "training-log",
+    "vanilla-javascript"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-21T13:53:08Z",
+   "created_at": "2026-11-21T09:38:03Z",
+   "license": null
+  },
+  "release": {
+   "id": 453584059,
+   "tag": "v2.6.0",
+   "published_at": "2026-11-21T09:39:42Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 928455834,
+   "full_name": "harrykibet/Estatia-Android",
+   "owner": "harrykibet",
+   "avatar_url": "https://avatars.githubusercontent.com/u/57428378?v=4",
+   "description": "Finding a rental property in Kenya can be a stressful and time-consuming process, requiring people to physically travel from one location to another in search of available listings. Our next-generation real estate app is designed to solve t",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-07T12:35:00Z",
+   "created_at": "2025-02-06T17:09:16Z",
+   "license": "Apache-2.0"
+  },
+  "release": {
+   "id": 212049072,
+   "tag": "release",
+   "published_at": "2025-04-13T06:26:59Z",
+   "prerelease": true,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1456368450,
+   "full_name": "fomovoz/fomotren",
+   "owner": "fomovoz",
+   "avatar_url": "https://avatars.githubusercontent.com/u/125177601?v=4",
+   "description": "Turn AI-written workout plans into a daily Android schedule with spoken timers and progress tracking.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "apk",
+    "fitness",
+    "workout",
+    "workout-planner",
+    "workout-timer"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-13T17:55:30Z",
+   "created_at": "2026-11-13T08:51:31Z",
+   "license": null
+  },
+  "release": {
+   "id": 444561093,
+   "tag": "v3.1.7",
+   "published_at": "2026-11-13T18:00:25Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1467582756,
+   "full_name": "talat016/yuruyus_asistani",
+   "owner": "talat016",
+   "avatar_url": "https://avatars.githubusercontent.com/u/359314712?v=4",
+   "description": "python - android - pedometer - step-counter - fitness-tracker - calorie-tracker - offline-app - health - yuruyus - adimsayar • python • flet • android • apk • yuruyus • kalori-hesaplama * step-counter",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-22T15:38:44Z",
+   "created_at": "2026-11-22T13:22:06Z",
+   "license": null
+  },
+  "release": {
+   "id": 454483830,
+   "tag": "v1.1",
+   "published_at": "2026-11-22T14:12:16Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1317565281,
+   "full_name": "Futahua/RoleplayChat",
+   "owner": "Futahua",
+   "avatar_url": "https://avatars.githubusercontent.com/u/226466458?v=4",
+   "description": "Offline Messenger-style roleplay chat journal for Android. Multi-speaker conversations, home screen widget, no account or network required.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-20T14:52:10Z",
+   "created_at": "2026-07-30T18:19:36Z",
+   "license": null
+  },
+  "release": {
+   "id": 362629507,
+   "tag": "v1.0",
+   "published_at": "2026-07-30T18:20:43Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1449322068,
+   "full_name": "sevenior/xam",
+   "owner": "sevenior",
+   "avatar_url": "https://avatars.githubusercontent.com/u/252235663?v=4",
+   "description": "am — неофициальная модификация (мод) мессенджера MAX для Android с режимом призрака, кастомизацией тем и сохранением удаленных сообщений.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "apk",
+    "client",
+    "ghost-mode",
+    "max",
+    "max-messenger",
+    "messenger",
+    "modifications",
+    "privacy"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-07T14:21:57Z",
+   "created_at": "2026-11-07T12:08:41Z",
+   "license": null
+  },
+  "release": {
+   "id": 437558057,
+   "tag": "v0.0.1",
+   "published_at": "2026-11-07T14:22:01Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1402908494,
+   "full_name": "nagumalliphani143-code/fitmax",
+   "owner": "nagumalliphani143-code",
+   "avatar_url": "https://avatars.githubusercontent.com/u/244284157?v=4",
+   "description": "Fitmax 0.0.1 - offline-first fitness app (Next.js/TS/Tailwind) with Android build via Capacitor",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-11T14:03:35Z",
+   "created_at": "2026-10-03T08:48:07Z",
+   "license": null
+  },
+  "release": {
+   "id": 402780291,
+   "tag": "v0.0.2",
+   "published_at": "2026-10-04T02:03:29Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1332678222,
+   "full_name": "Niranjan266/Nook",
+   "owner": "Niranjan266",
+   "avatar_url": "https://avatars.githubusercontent.com/u/130957609?v=4",
+   "description": "Nook by Niranjan D: a private real-time messenger with voice and video calls, disappearing messages and snaps. React, Node.js, Socket.IO, WebRTC and a React Native Android app.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "chat-app",
+    "messenger",
+    "nodejs",
+    "react",
+    "react-native",
+    "socket-io",
+    "webrtc"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-21T19:05:34Z",
+   "created_at": "2026-08-13T03:56:59Z",
+   "license": null
+  },
+  "release": {
+   "id": 393601914,
+   "tag": "v1.0.10",
+   "published_at": "2026-09-22T09:33:13Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1364511165,
+   "full_name": "Hymnia-hy/runner-metronome",
+   "owner": "Hymnia-hy",
+   "avatar_url": "https://avatars.githubusercontent.com/u/298935813?v=4",
+   "description": "A native Android running metronome — steady cadence, soft tones, never interrupts your music.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "cadence",
+    "fitness",
+    "jetpack-compose",
+    "kotlin",
+    "metronome",
+    "running"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-27T14:39:18Z",
+   "created_at": "2026-09-10T16:05:59Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 387512068,
+   "tag": "v1.21",
+   "published_at": "2026-09-12T08:59:34Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1217331065,
+   "full_name": "LamaJoker/kinetic-vercel-ready",
+   "owner": "LamaJoker",
+   "avatar_url": "https://avatars.githubusercontent.com/u/268556678?v=4",
+   "description": "Carnet de musculation hors-ligne (PWA + Android) — Alpine.js, TypeScript, Supabase, architecture hexagonale",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "alpinejs",
+    "fitness",
+    "offline-first",
+    "pwa",
+    "supabase",
+    "typescript",
+    "vitest"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-12T11:53:39Z",
+   "created_at": "2026-04-21T19:26:50Z",
+   "license": null
+  },
+  "release": {
+   "id": 461798792,
+   "tag": "v9.17.2",
+   "published_at": "2026-11-28T19:19:54Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1436900240,
+   "full_name": "changanhe/Waylore",
+   "owner": "changanhe",
+   "avatar_url": "https://avatars.githubusercontent.com/u/349173240?v=4",
+   "description": "Waylore 客行录 — A local-first travel and life journal for Windows, Android phones and tablets. 把旅途与日常收进自己的故事。",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "flutter",
+    "travel-journal",
+    "windows"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-10-29T09:14:56Z",
+   "created_at": "2026-10-28T10:00:44Z",
+   "license": null
+  },
+  "release": {
+   "id": 426683572,
+   "tag": "v1.0.0",
+   "published_at": "2026-10-29T08:49:24Z",
+   "prerelease": false,
+   "apk_count": 4
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1462364440,
+   "full_name": "guritso/chatso",
+   "owner": "guritso",
+   "avatar_url": "https://avatars.githubusercontent.com/u/77638636?v=4",
+   "description": "End-to-end encrypted peer-to-peer Android messenger for local networks, VPNs, and localhost over direct TCP sockets with zero central servers.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-28T21:04:43Z",
+   "created_at": "2026-11-18T05:36:13Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 461947120,
+   "tag": "v1.2.13",
+   "published_at": "2026-11-28T23:54:15Z",
+   "prerelease": false,
+   "apk_count": 5
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1359313497,
+   "full_name": "barrydeen/openfit",
+   "owner": "barrydeen",
+   "avatar_url": "https://avatars.githubusercontent.com/u/170961995?v=4",
+   "description": "OpenFit - privacy-first open-source lifting and nutrition tracking for Android",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "fitness",
+    "grapheneos",
+    "jetpack-compose",
+    "kotlin",
+    "nutrition",
+    "open-source",
+    "privacy",
+    "room"
+   ],
+   "archived": false,
+   "default_branch": "master",
+   "updated_at": "2026-11-10T20:01:58Z",
+   "created_at": "2026-09-06T16:15:28Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 385169576,
+   "tag": "v0.4.0",
+   "published_at": "2026-09-09T01:41:26Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1459041466,
+   "full_name": "unisic/unisend",
+   "owner": "unisic",
+   "avatar_url": "https://avatars.githubusercontent.com/u/300667216?v=4",
+   "description": "Unisend: a privacy-first Matrix chat client in Rust and GPUI for Android and the desktop, with Beeper's bridges to WhatsApp, Signal, Messenger and more. Work in progress.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "beeper",
+    "gpui",
+    "matrix",
+    "matrix-client",
+    "privacy",
+    "rust"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-20T19:02:26Z",
+   "created_at": "2026-11-15T17:10:09Z",
+   "license": null
+  },
+  "release": {
+   "id": 461719337,
+   "tag": "v0.1.3",
+   "published_at": "2026-11-28T17:09:26Z",
+   "prerelease": false,
+   "apk_count": 5
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1462735720,
+   "full_name": "Kostadinosk/PulseMesh",
+   "owner": "Kostadinosk",
+   "avatar_url": "https://avatars.githubusercontent.com/u/43925292?v=4",
+   "description": "Off-grid Android mesh messenger & full-duplex voice communicator — E2EE @username accounts, BLE 0xCAFE/0xCAFF, Wi-Fi Direct, Acoustic AFSK & offline Web Mercator GPS maps.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "bluetooth-low-energy",
+    "e2ee",
+    "jetpack-compose",
+    "kotlin",
+    "mesh-network",
+    "off-grid",
+    "offline-maps",
+    "p2p",
+    "walkie-talkie",
+    "wifi-direct"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-27T03:44:14Z",
+   "created_at": "2026-11-18T11:56:08Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 460044016,
+   "tag": "v2.1.1",
+   "published_at": "2026-11-27T01:05:45Z",
+   "prerelease": false,
+   "apk_count": 7
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1424814034,
+   "full_name": "soawarden-droid/adin-ghostx",
+   "owner": "soawarden-droid",
+   "avatar_url": "https://avatars.githubusercontent.com/u/339300342?v=4",
+   "description": "XA GHOST: an offline Bluetooth text messenger for paired Android phones. No server, internet, root or account needed, with APKs built and published by GitHub Actions.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-12T06:04:50Z",
+   "created_at": "2026-10-18T20:54:40Z",
+   "license": null
+  },
+  "release": {
+   "id": 416713720,
+   "tag": "v1.0-test",
+   "published_at": "2026-10-18T21:05:45Z",
+   "prerelease": true,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1455456603,
+   "full_name": "luannamorim/myfit",
+   "owner": "luannamorim",
+   "avatar_url": "https://avatars.githubusercontent.com/u/107324830?v=4",
+   "description": "Personal, offline Android workout tracker: workouts, reliable rest timer, history, body progress and encrypted backups. Kotlin + Jetpack Compose.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "fitness",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "offline-first",
+    "workout-tracker"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-19T20:20:26Z",
+   "created_at": "2026-11-12T15:05:37Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 452894966,
+   "tag": "v1.18.2",
+   "published_at": "2026-11-20T16:00:18Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1436443481,
+   "full_name": "wolfqing/openchat",
+   "owner": "wolfqing",
+   "avatar_url": "https://avatars.githubusercontent.com/u/24562430?v=4",
+   "description": "Offline-first mesh messenger for blackouts, disasters and crowded places. Bluetooth LE mesh + Nostr, bitchat-compatible, clean-room Kotlin, MIT.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "bitchat",
+    "bluetooth-low-energy",
+    "bluetooth-mesh",
+    "decentralized",
+    "disaster-response",
+    "emergency-communication",
+    "end-to-end-encryption",
+    "jetpack-compose",
+    "kotlin",
+    "mesh-network",
+    "noise-protocol",
+    "nostr",
+    "offline-first",
+    "offline-messaging",
+    "peer-to-peer",
+    "tor"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-12T02:11:17Z",
+   "created_at": "2026-10-28T00:53:25Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 460249349,
+   "tag": "v0.7.18",
+   "published_at": "2026-11-27T06:44:06Z",
+   "prerelease": true,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1465141010,
+   "full_name": "gergelyvagujhelyi/Sotto",
+   "owner": "gergelyvagujhelyi",
+   "avatar_url": "https://avatars.githubusercontent.com/u/13369913?v=4",
+   "description": "End-to-end encrypted messaging app with post-quantum key exchange, voice calls, and a zero-knowledge relay server.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "double-ratchet",
+    "end-to-end-encryption",
+    "fastapi",
+    "kotlin",
+    "messenger",
+    "post-quantum-cryptography",
+    "privacy",
+    "signal-protocol",
+    "webrtc"
+   ],
+   "archived": false,
+   "default_branch": "develop",
+   "updated_at": "2026-11-20T18:42:14Z",
+   "created_at": "2026-11-20T07:51:43Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 461022321,
+   "tag": "v0.7.31",
+   "published_at": "2026-11-27T20:09:32Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1449638614,
+   "full_name": "Dan-Irl/Trakta",
+   "owner": "Dan-Irl",
+   "avatar_url": "https://avatars.githubusercontent.com/u/24541003?v=4",
+   "description": "Free, open source and offline app for Swedish work travel deductions: per diem (traktamente), business driving (milersättning) and commuting (reseavdrag). Flutter, Android.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "android",
+    "dart",
+    "fintech",
+    "flutter",
+    "local-first",
+    "milersattning",
+    "offline-first",
+    "privacy",
+    "reseavdrag",
+    "sweden",
+    "tax",
+    "traktamente"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-07T20:27:47Z",
+   "created_at": "2026-11-07T18:39:05Z",
+   "license": "Apache-2.0"
+  },
+  "release": {
+   "id": 437830252,
+   "tag": "v1.1.0",
+   "published_at": "2026-11-09T08:45:36Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1459070725,
+   "full_name": "indranil098/HyperGym",
+   "owner": "indranil098",
+   "avatar_url": "https://avatars.githubusercontent.com/u/334040085?v=4",
+   "description": "Its a gym buddy for myself.",
+   "stars": 1,
+   "forks": 0,
+   "topics": [
+    "ai",
+    "android",
+    "fitness",
+    "gym",
+    "llm",
+    "react-native",
+    "typescript"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-15T18:34:51Z",
+   "created_at": "2026-11-15T17:41:16Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 448900230,
+   "tag": "v1.0.1",
+   "published_at": "2026-11-17T16:27:53Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
   "last_verified": "2026-11-28",
   "repo": {
    "id": 1171768667,
@@ -361598,6 +363981,273 @@
    "id": 3626983,
    "tag": "v1.0.0",
    "published_at": "2016-07-11T08:24:19Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 520170237,
+   "full_name": "AbbyGarvey/kivy-android",
+   "owner": "AbbyGarvey",
+   "avatar_url": "https://avatars.githubusercontent.com/u/74800099?v=4",
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2022-08-01T15:46:30Z",
+   "created_at": "2022-08-01T15:45:07Z",
+   "license": null
+  },
+  "release": {
+   "id": 73356551,
+   "tag": "e",
+   "published_at": "2022-08-01T15:56:14Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1006843321,
+   "full_name": "Rigel2118/kivycalc",
+   "owner": "Rigel2118",
+   "avatar_url": "https://avatars.githubusercontent.com/u/102708836?v=4",
+   "description": "Android minimalistic calculator",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2025-09-24T04:00:50Z",
+   "created_at": "2025-06-23T04:43:31Z",
+   "license": "GPL-2.0"
+  },
+  "release": {
+   "id": 249548741,
+   "tag": "v0.6.0-beta",
+   "published_at": "2025-09-24T04:40:20Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1281791209,
+   "full_name": "mtransitapps/ca-annapolis-valley-tidal-transit-bus-android",
+   "owner": "mtransitapps",
+   "avatar_url": "https://avatars.githubusercontent.com/u/6185836?v=4",
+   "description": "Annapolis Valley Tidal Transit buses for MonTransit",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "master",
+   "updated_at": "2026-11-10T12:12:45Z",
+   "created_at": "2026-06-26T23:43:52Z",
+   "license": "Apache-2.0"
+  },
+  "release": {
+   "id": 460581007,
+   "tag": "26.11.27_r2115",
+   "published_at": "2026-11-27T12:34:50Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 415609549,
+   "full_name": "Shubhashis-coder/calendar-android",
+   "owner": "Shubhashis-coder",
+   "avatar_url": "https://avatars.githubusercontent.com/u/75737358?v=4",
+   "description": "my 1st application using kivy",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2021-10-10T14:52:53Z",
+   "created_at": "2021-10-10T14:29:57Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 51100351,
+   "tag": "v1.0",
+   "published_at": "2021-10-10T14:35:36Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1193910215,
+   "full_name": "devpapet/meditation-app",
+   "owner": "devpapet",
+   "avatar_url": "https://avatars.githubusercontent.com/u/271594039?v=4",
+   "description": "Python Kivy Android app",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-03-28T11:50:42Z",
+   "created_at": "2026-03-27T17:56:04Z",
+   "license": null
+  },
+  "release": {
+   "id": 302545916,
+   "tag": "v1.0",
+   "published_at": "2026-03-27T20:35:15Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 61196290,
+   "full_name": "joshua-kairu/transition-demonstration",
+   "owner": "joshua-kairu",
+   "avatar_url": "https://avatars.githubusercontent.com/u/17272878?v=4",
+   "description": "A simple demonstration of Android transitions.",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "master",
+   "updated_at": "2016-06-15T09:41:19Z",
+   "created_at": "2016-06-15T09:40:08Z",
+   "license": "GPL-3.0"
+  },
+  "release": {
+   "id": 3448047,
+   "tag": "v1.0.0",
+   "published_at": "2016-06-15T09:43:18Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1285367587,
+   "full_name": "chartmann1590/crowdsource-transit",
+   "owner": "chartmann1590",
+   "avatar_url": "https://avatars.githubusercontent.com/u/73352603?v=4",
+   "description": "Community-powered crowdsourced public transit locator — Android + Web",
+   "stars": 0,
+   "forks": 0,
+   "topics": [
+    "android",
+    "crowdsourcing",
+    "jetpack-compose",
+    "kotlin",
+    "open-source",
+    "public-transit"
+   ],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-10-22T16:38:41Z",
+   "created_at": "2026-06-30T18:26:19Z",
+   "license": "MIT"
+  },
+  "release": {
+   "id": 456245903,
+   "tag": "v1.0.102",
+   "published_at": "2026-11-24T02:47:26Z",
+   "prerelease": false,
+   "apk_count": 2
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1239257223,
+   "full_name": "mtransitapps/ca-kitimat-stikine-region-transit-bus-android",
+   "owner": "mtransitapps",
+   "avatar_url": "https://avatars.githubusercontent.com/u/6185836?v=4",
+   "description": "Kitimat-Stikine region (BC Transit) buses for MonTransit",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "master",
+   "updated_at": "2026-11-11T16:32:25Z",
+   "created_at": "2026-05-14T23:18:20Z",
+   "license": "Apache-2.0"
+  },
+  "release": {
+   "id": 440954470,
+   "tag": "26.11.10_r2115",
+   "published_at": "2026-11-10T21:50:28Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 1472626314,
+   "full_name": "nhatlong2595-max/dtt-finance-android",
+   "owner": "nhatlong2595-max",
+   "avatar_url": "https://avatars.githubusercontent.com/u/339557475?v=4",
+   "description": "DTT Finance - Personal Finance Management Android App",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2026-11-26T08:20:12Z",
+   "created_at": "2026-11-26T03:38:23Z",
+   "license": null
+  },
+  "release": {
+   "id": 459235986,
+   "tag": "v1.1.45",
+   "published_at": "2026-11-26T10:08:20Z",
+   "prerelease": false,
+   "apk_count": 1
+  }
+ },
+ {
+  "schema": 1,
+  "last_verified": "2026-11-29",
+  "repo": {
+   "id": 613053894,
+   "full_name": "AndreySamoylov/Finance",
+   "owner": "AndreySamoylov",
+   "avatar_url": "https://avatars.githubusercontent.com/u/64429941?v=4",
+   "description": "Приложение для управления личными финансами под ОС Android",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "archived": false,
+   "default_branch": "main",
+   "updated_at": "2023-10-01T12:39:57Z",
+   "created_at": "2023-03-12T18:48:03Z",
+   "license": null
+  },
+  "release": {
+   "id": 397586592,
+   "tag": "release_2023",
+   "published_at": "2026-09-27T09:34:18Z",
    "prerelease": false,
    "apk_count": 1
   }
